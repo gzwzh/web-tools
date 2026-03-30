@@ -1,0 +1,2696 @@
+{
+  "common": {
+    "home": "홈",
+    "websiteDetection": "웹사이트 검사",
+    "seoTools": "SEO 도구",
+    "devTools": "개발 도구",
+    "encodingConversion": "인코딩 변환",
+    "otherTools": "기타 도구",
+    "feedback": "문제 피드백",
+    "customization": "소프트웨어 커스터마이징/연락처",
+    "back": "뒤로 가기",
+    "appName": "전능站长工具",
+    "brandName": "거북오름 소속 제품",
+    "loading": "로딩 중...",
+    "processing": "처리 중",
+    "processingDescription": "잠시 기다려주세요. 데이터를 처리하고 있습니다...",
+    "inProgress": "처리 중",
+    "search": "검색 도구...",
+    "my": "나의",
+    "menu": "메뉴",
+    "settings": "설정",
+    "all": "전체",
+    "category": "카테고리",
+    "noToolsFound": "일치하는 도구가 없습니다",
+    "recommended": "추천",
+    "usageCount": "{{count}} 회 사용",
+    "toolsCount": "{{count}} 개의 도구",
+    "export": "내보내기",
+    "usageInstructions": "사용 방법"
+  },
+  "auth": {
+    "login": "로그인",
+    "logout": "로그아웃",
+    "userInfo": "사용자 정보",
+    "nickname": "별명",
+    "avatar": "프로필 사진",
+    "user": "사용자",
+    "loggedIn": "로그인됨",
+    "loggingOut": "로그아웃 중...",
+    "loggingIn": "로그인 중...",
+    "loginInstructions": "브라우저에서 로그인을 완료해 주세요",
+    "cancelLogin": "로그인 취소",
+    "loginFailed": "로그인 실패",
+    "retry": "재시도",
+    "close": "닫기",
+    "loginDescription": "아래 버튼을 클릭하면 브라우저에서 로그인 페이지가 열립니다. 로그인 후 소프트웨어는 자동으로 로그인 상태를 동기화합니다.",
+    "loginTip": "💡 팁: 브라우저가 열려 있는지 확인하세요. 로그인 중에는 브라우저 창을 닫지 마세요.",
+    "openBrowserLogin": "브라우저로 로그인",
+    "cancel": "취소",
+    "loginReminder": "로그인 알림",
+    "loginRequiredTitle": "로그인 알림",
+    "loginRequiredDescription": "해당 기능을 사용하려면 로그인이 필요합니다. 로그인하면 완전한 서비스 경험을 즐길 수 있습니다.",
+    "loginActionDescription": "아래 버튼을 클릭하면 로그인 페이지가 열립니다. 로그인 페이지에서 로그인 작업을 수행하세요.",
+    "loginNow": "즉시 로그인",
+    "loginBenefit": "로그인하면 모든 기능을 사용할 수 있습니다",
+    "errors": {
+      "getLoginUrlFailed": "로그인 URL 가져오기 실패: {{message}}",
+      "getLoginUrlException": "로그인 URL 예외: {{error}}",
+      "loginCancelled": "로그인 취소됨",
+      "pollingAbnormal": "폴링 비정상: {{message}}",
+      "pollingFailed": "폴링 실패: {{error}}",
+      "loginTimeout": "로그인 시간 초과",
+      "checkLoginStatusFailed": "로그인 상태 확인 실패, 상태 코드: {{status}}",
+      "checkLoginException": "로그인 확인 예외",
+      "getUserInfoFailed": "사용자 정보 가져오기 실패: {{message}}",
+      "getUserInfoException": "사용자 정보 예외: {{error}}",
+      "logoutFailed": "로그아웃 실패: {{message}}",
+      "logoutException": "로그아웃 예외: {{error}}",
+      "getFeedbackUrlFailed": "피드백 URL 가져오기 실패: {{message}}",
+      "getFeedbackUrlException": "피드백 URL 예외: {{error}}"
+    }
+  },
+  "favorite": {
+    "add": "즐겨찾기에 추가",
+    "remove": "즐겨찾기에서 제거",
+    "label": "즐겨찾기",
+    "failed": "작업 실패"
+  },
+  "errors": {
+    "fetchCustomUrlFailed": "커스텀 페이지 링크 가져오기 실패:",
+    "fetchFeedbackUrlFailed": "문제 피드백 페이지 링크 가져오기 실패:",
+    "copyFailed": "복사 실패",
+    "networkError": "네트워크 연결 오류",
+    "somethingWentWrong": "오류 발생",
+    "unexpectedError": "죄송합니다, 예기치 않은 오류가 발생했습니다",
+    "noData": "데이터 없음",
+    "noRelatedData": "관련 데이터 없음",
+    "noAds": "광고 없음",
+    "fetchAdsError": "광고 가져오기 예외",
+    "lookupFailed": "검색 실패"
+  },
+  "tools": {
+    "csr": {
+      "title": "CSR 생성 및 확인",
+      "description": "CSR 파일 온라인 생성 및 확인 도구"
+    },
+    "whois": {
+      "title": "도메인 WHOIS 조회",
+      "description": "도메인의 WHOIS 정보와 등록 정보를 온라인으로 조회하는 도구"
+    },
+    "dns": {
+      "title": "도메인 DNS 조회",
+      "description": "온라인으로 도메인 해석 기록(A, MX, CNAME 등)을 검색하는 도구"
+    },
+    "dnsEnhanced": {
+      "title": "도메인 DNS 조회(강화판)",
+      "description": "대량의 기록을 효율적으로 처리할 수 있는 가상 스크롤 최적화된 DNS 조회 도구"
+    },
+    "httpStatus": {
+      "title": "HTTP 상태 코드 조회 도구",
+      "description": "무료로 HTTP 페이지의 상태 코드를 검사하는 온라인 도구"
+    },
+    "gzip": {
+      "title": "웹 페이지 Gzip 압축 테스트",
+      "description": "웹 페이지가 GZIP 압축되었는지 확인하고 압축률을 측정하는 도구"
+    },
+    "ssl": {
+      "title": "SSL 인증서 검사",
+      "description": "온라인 SSL 인증서 검사 도구로, 인증서 세부 정보와 유효기간을 확인할 수 있습니다."
+    },
+    "browserInfo": {
+      "title": "브라우저 정보 확인",
+      "description": "현재 사용 중인 브라우저의 자세한 정보를 무료로 확인할 수 있는 도구"
+    },
+    "useragent": {
+      "title": "UserAgent 분석 및 조회",
+      "description": "UA 온라인 분석 및 조회 도구로, 브라우저와 장치 정보를 파싱합니다."
+    },
+    "websocket": {
+      "title": "온라인 WebSocket 인터페이스 테스트",
+      "description": "무료로 웹소켓 인터페이스를 테스트할 수 있는 온라인 도구"
+    },
+    "viewSource": {
+      "title": "웹 페이지 소스 코드 보기",
+      "description": "웹 페이지의 소스 코드를 온라인으로 확인할 수 있는 도구"
+    },
+    "metaGenerator": {
+      "title": "웹 페이지 Meta 태그 생성",
+      "description": "웹 디자인 도구로 Meta 태그를 온라인으로 생성할 수 있는 도구"
+    },
+    "metaCheck": {
+      "title": "웹 페이지 META 검사",
+      "description": "웹 페이지 내의 META 태그 정보를 온라인으로 검사하는 도구"
+    },
+    "robots": {
+      "title": "robots.txt 생성기",
+      "description": "온라인으로 robots.txt 파일 생성"
+    },
+    "emailEncrypt": {
+      "title": "온라인 Email 주소 암호화",
+      "description": "이메일 주소를 인코딩 형식으로 변환하여 스팸을 줄임"
+    },
+    "phpReference": {
+      "title": "PHP 함수 참조 표",
+      "description": "PHP 온라인 함수 참조 목록"
+    },
+    "htmlPreview": {
+      "title": "HTML 코드 디버깅 및 미리보기",
+      "description": "HTML 코드를 온라인으로 디버깅 및 미리보기 할 수 있는 도구"
+    },
+    "jsDebug": {
+      "title": "JavaScript 코드 디버깅",
+      "description": "JavaScript 코드를 온라인으로 실행 및 디버깅할 수 있는 도구"
+    },
+    "shieldBadge": {
+      "title": "배지 생성기",
+      "description": "온라인으로 SVG 배지 생성"
+    },
+    "favicon": {
+      "title": "온라인 Favicon 아이콘 생성",
+      "description": "안전한 온라인 Favicon 아이콘 변환 도구"
+    },
+    "cssGlassmorphism": {
+      "title": "CSS 투명한 유리 효과 생성기",
+      "description": "하나의 클릭으로 CSS 투명한 유리 효과 코드를 생성합니다."
+    },
+    "cssNeumorphism": {
+      "title": "신형 모양 CSS 코드 생성기",
+      "description": "하나의 클릭으로 신형 모양 CSS 스타일 코드 예시를 생성합니다."
+    },
+    "pxToRem": {
+      "title": "PX에서 REM 변환기",
+      "description": "批量将CSS中的PX单位转换为REM"
+    },
+    "cssBorderRadius": {
+      "title": "CSS 둥근 테두리 효과 생성",
+      "description": "온라인으로 CSS 테두리 둥근 테두리 스타일을 디버그합니다."
+    },
+    "cssTextShadow": {
+      "title": "CSS 글자 그림자 효과 생성",
+      "description": "온라인으로 CSS 글자 그림자를 디버그하고 CSS 코드를 생성합니다."
+    },
+    "cssBoxShadow": {
+      "title": "DIV 요소 그림자 효과 생성",
+      "description": "하나의 클릭으로 DIV 요소의 그림자를 디버그하고 CSS 코드를 생성합니다."
+    },
+    "base64": {
+      "title": "Base64 인코딩/디코딩",
+      "description": "온라인 Base64 인코딩/디코딩 도구"
+    },
+    "urlEncode": {
+      "title": "URL 인코딩/디코딩",
+      "description": "온라인 URL 인코딩/디코딩 도구"
+    },
+    "htmlEntity": {
+      "title": "HTML 엔티티 인코딩/디코딩",
+      "description": "온라인 HTML 엔티티 인코딩/디코딩 도구"
+    },
+    "jsMinify": {
+      "title": "JS 압축 및 포맷팅",
+      "description": "온라인 JavaScript 코드 압축 및 아름답게 정렬 도구"
+    },
+    "cssMinify": {
+      "title": "CSS 압축 및 포맷팅",
+      "description": "온라인 CSS 코드 압축 및 아름답게 정렬 도구"
+    },
+    "desktopShortcut": {
+      "title": "웹사이트 데스크톱 단축키",
+      "description": "웹사이트에 데스크톱 단축기를 추가하여 웹사이트에 쉽게 접근할 수 있습니다."
+    },
+    "pageRefresh": {
+      "title": "웹페이지 주기적 새로고침",
+      "description": "지정된 원격 웹사이트를 온라인으로 주기적으로 새로고침합니다."
+    },
+    "httpCodes": {
+      "title": "HTTP 상태 코드",
+      "description": "HTTP 상태/응답 코드 온라인 참조"
+    },
+    "workerDemo": {
+      "title": "웹 워커 성능 데모",
+      "description": "웹 워커가 중 작업의 성능을 향상시키는 방법을 보여줍니다"
+    },
+    "formValidation": {
+      "title": "폼 유효성 검증 시뮬레이션",
+      "description": "실시간 검증과 오류 메시지 포함한 전체적인 폼 유효성 검증 기능을 보여줍니다."
+    }
+  },
+  "categories": {
+    "detection": "웹사이트 감지",
+    "seo": "SEO 도구",
+    "dev": "개발 도구",
+    "encode": "인코딩 변환",
+    "other": "기타 도구"
+  },
+  "footer": {
+    "description": "전문가용 온라인 전반적인 SEO 최적화 도구박스입니다. 웹사이트 감지, SEO 최적화, 개발 도구 등 다양한 서비스를 제공합니다.",
+    "toolCategories": "도구 카테고리",
+    "brandAI": "거북오아이 하위 제품",
+    "brandAlt": "곤궁"
+  },
+  "validation": {
+    "required": "{{field}}는 필수항입니다.",
+    "minLength": "{{field}}는 최소 {{count}}자 이상이어야 합니다.",
+    "maxLength": "{{field}}는 최대 {{count}}자 이하이어야 합니다.",
+    "invalidFormat": "{{field}}의 형식이 올바르지 않습니다.",
+    "email": "유효한 이메일 주소를 입력해주세요.",
+    "url": "유효한 URL 주소를 입력해주세요.",
+    "domain": "유효한 도메인을 입력해주세요.",
+    "ip": "유효한 IP 주소를 입력해주세요.",
+    "phone": "유효한 전화번호를 입력해주세요.",
+    "password": "비밀번호는 대문자, 소문자, 숫자가 포함되어야 하며 6~20자 길이여야 합니다."
+  },
+  "exporter": {
+    "unsupportedFormat": "지원하지 않는 파일 형식: {{format}}",
+    "csvRequiresArrayOrObject": "CSV 내보내기는 배열 또는 객체 데이터가 필요합니다.",
+    "toolUsageInfo": "도구 사용 정보",
+    "tool": "도구",
+    "time": "시간",
+    "url": "웹사이트",
+    "version": "버전",
+    "dnsReportTitle": "DNS 조회 결과 보고서",
+    "dnsReportDescription": "도메인 해석 기록 상세 정보",
+    "summaryTitle": "요약",
+    "domain": "도메인",
+    "recordCount": "총 레코드 수",
+    "recordCountValue": "{{count}}개",
+    "queryTime": "조회 시간",
+    "typeDescriptions": {
+      "A": "IPv4 주소 레코드",
+      "AAAA": "IPv6 주소 레코드",
+      "MX": "메일 서버 레코드",
+      "TXT": "텍스트 레코드",
+      "CNAME": "별명 레코드",
+      "NS": "도메인 서버 레코드",
+      "SOA": "승인이름 레코드"
+    },
+    "record": "레코드",
+    "otherRecords": "기타 레코드",
+    "recordIndex": "레코드 {{index}}",
+    "priority": "우선순위",
+    "class": "분류",
+    "exportData": "데이터 내보내기",
+    "dnsToolName": "DNS 조회 도구",
+    "exportInfo": "내보내기 정보",
+    "exportTime": "내보내기 시간",
+    "formats": {
+      "json": "구조화된 데이터 형식으로 프로그램이 쉽게 처리할 수 있습니다.",
+      "csv": "표 형식의 데이터로 Excel에 적합합니다.",
+      "txt": "순수한 텍스트 형식으로 읽기 쉽습니다.",
+      "xml": "데이터 교환에 적합한 마크업 언어 형식입니다.",
+      "pdf": "인쇄 및 공유에 적합한 문서 형식입니다."
+    }
+  },
+  "base64": {
+    "title": "Base64 인코딩/디코딩",
+    "description": "온라인 Base64 인코딩 및 디코딩 도구",
+    "encode": "인코딩",
+    "decode": "디코딩",
+    "originalText": "원본 텍스트",
+    "base64String": "Base64 문자열",
+    "base64Result": "Base64 결과",
+    "decodeResult": "디코딩 결과",
+    "placeholderEncode": "인코딩할 텍스트를 입력하세요...",
+    "placeholderDecode": "디코딩할 Base64 문자열을 입력하세요...",
+    "resultPlaceholder": "결과는 여기에 표시됩니다...",
+    "inputPlaceholder": "변환할 내용을 입력하세요",
+    "decodeError": "디코딩 실패했습니다. 올바른 Base64 문자열인지 확인해주세요.",
+    "encodeError": "인코딩 실패했습니다.",
+    "charCount": "문자 수: {{count}}",
+    "clear": "입력 초기화",
+    "copy": "결과 복사",
+    "copied": "복사되었습니다",
+    "convert": "즉시 변환",
+    "swap": "모드 변경",
+    "ariaLabel": "Base64 인코딩/디코딩 도구",
+    "modeSelection": "변환 모드 선택",
+    "encodeMode": "인코딩 모드",
+    "decodeMode": "디코딩 모드",
+    "inputLabelEncode": "인코딩할 텍스트 입력",
+    "inputLabelDecode": "디코딩할 Base64 문자열 입력",
+    "outputLabelEncode": "Base64 인코딩 결과",
+    "outputLabelDecode": "Base64 디코딩 결과",
+    "whatIsBase64": "무엇이 Base64인가요?",
+    "base64Info": "Base64는 64개의 인쇄 가능한 문자를 사용하여 이진 데이터를 표현하는 인코딩 방법입니다. URL, 쿠키, 웹 페이지 또는 텍스트 기반 프로토콜에서 작은 이진 데이터를 전송할 때 일반적으로 사용됩니다."
+  },
+  "dns": {
+    "title": "도메인 이름 해석 기록 조회",
+    "description": "DNS 메모리 검색기를 사용하여 온라인에서 DNS 기록(A, MX, CNAME 등) 찾기",
+    "placeholder": "예를 들어 example.com 입력하세요",
+    "invalidDomain": "유효한 도메인 형식(예: example.com)을 입력하세요",
+    "domainInput": "도메인 입력",
+    "validFormat": "도메인 형식이 올바르습니다",
+    "typeSelect": "DNS 기록 유형 선택",
+    "searchBtn": "DNS 기록 검색",
+    "loadingTitle": "DNS 기록 검색 중",
+    "loadingDesc": "잠시만 기다려주세요. 도메인의 DNS 기록을 검색하고 있습니다...",
+    "resultRegion": "DNS 검색 결과",
+    "recordCount": "{{count}} 개",
+    "typeRecordRegion": "{{type}} 기록",
+    "querying": "DNS 기록 검색 중",
+    "queryingDesc": "잠시만 기다려주세요. 도메인의 DNS 기록을 검색하고 있습니다...",
+    "foundRecords": "총 {{count}} 개의 기록 발견",
+    "queryTime": "검색 시간: {{time}}",
+    "export": "결과 내보내기",
+    "noRecords": "DNS 기록 없음",
+    "noRecordsDesc": "해당 도메인에는 어떠한 DNS 기록도 없습니다",
+    "typeInfo": "DNS 기록 유형 설명",
+    "priority": "우선순위: {{priority}}",
+    "types": {
+      "ALL": "전체",
+      "A": "A 기록",
+      "AAAA": "AAAA 기록",
+      "MX": "MX 기록",
+      "TXT": "TXT 기록",
+      "CNAME": "CNAME 기록",
+      "NS": "NS 기록",
+      "SOA": "SOA 기록"
+    },
+    "typeDescs": {
+      "A": "IPv4 주소",
+      "AAAA": "IPv6 주소",
+      "MX": "메일 서버",
+      "TXT": "텍스트 기록",
+      "CNAME": "별명 기록",
+      "NS": "도메인 서버",
+      "SOA": "승인 기록"
+    },
+    "typeDetails": {
+      "A": "도메인을 IPv4 주소로 지정합니다",
+      "AAAA": "도메인을 IPv6 주소로 지정합니다",
+      "MX": "우선 순위가 낮은 숫자가 우선순위가 높습니다",
+      "TXT": "SPF, DKIM 등에 대한 텍스트 정보를 저장합니다",
+      "CNAME": "도메인을 다른 도메인(별명)으로 지정합니다",
+      "NS": "도메인의 DNS 서버를 지정합니다"
+    }
+  },
+  "whois": {
+    "title": "도메인 WHOIS 정보 검색",
+    "description": "도메인의 WHOIS 정보와 등록 정보를 온라인으로 조회합니다.",
+    "placeholder": "예를 들어 example.com 입력하세요",
+    "invalidDomain": "유효한 도메인 형식(예: example.com)을 입력하세요",
+    "querying": "WHOIS 정보를 조회 중입니다.",
+    "queryingDesc": "잠시 기다려주세요. 도메인의 등록 정보를 검색하고 있습니다...",
+    "domainInfo": "도메인 정보",
+    "registrar": "등록사",
+    "creationDate": "등록일",
+    "expirationDate": "만료일",
+    "updatedDate": "수정일",
+    "dnssec": "DNSSEC",
+    "dnssecDisabled": "미사용",
+    "expired": "{{days}}일 만료됨",
+    "expiringSoon": "{{days}}일 후 만료",
+    "remaining": "{{days}}일 남음",
+    "dnsServer": "DNS 서버",
+    "domainStatus": "도메인 상태",
+    "registrantInfo": "등록자 정보",
+    "name": "이름",
+    "organization": "기관",
+    "country": "국가",
+    "email": "이메일",
+    "noInfo": "관련 정보를 찾을 수 없습니다.",
+    "domain": "도메인",
+    "rawData": "원시 데이터",
+    "toggleRawData": "원시 데이터 펼치기/접기",
+    "copyRawData": "원시 데이터 복사",
+    "copy": "복사",
+    "copied": "복사 완료",
+    "whatIsWhois": "WHOIS란 무엇인가요?",
+    "about": "WHOIS는 도메인 등록 정보를 조회하는 프로토콜입니다. WHOIS 조회를 통해 등록자, 등록일, 만료일, DNS 서버, 등록자 정보 등을 확인할 수 있습니다. 이는 도메인 거래, 브랜드 보호 및 안전 조사에 유용합니다."
+  },
+  "httpStatus": {
+    "title": "HTTP 상태 코드 검사 도구",
+    "description": "웹 페이지의 HTTP 상태 코드와 응답 정보를 온라인으로 검사합니다.",
+    "placeholder": "예: https://example.com",
+    "check": "검사",
+    "followRedirects": "자동 리다이렉트 따르기",
+    "urlEmpty": "URL을 입력하세요",
+    "checkFailed": "검사 실패",
+    "serverError": "서버 연결 실패. 잠시 후 다시 시도해 주세요.",
+    "unknownStatus": "알 수 없는 상태",
+    "responseTime": "응답 시간",
+    "headers": "응답 헤더",
+    "redirectUrl": "리다이렉트 URL",
+    "contentType": "콘텐츠 유형",
+    "contentLength": "콘텐츠 길이",
+    "server": "서버",
+    "showHeaders": "응답 헤더 표시",
+    "hideHeaders": "응답 헤더 숨기기",
+    "status": {
+      "100": "계속",
+      "101": "프로토콜 전환",
+      "200": "성공",
+      "201": "생성됨",
+      "204": "내용 없음",
+      "301": "영구 리다이렉트",
+      "302": "임시 리다이렉트",
+      "304": "변경되지 않음",
+      "307": "임시 리다이렉트",
+      "308": "영구 리다이렉트",
+      "400": "잘못된 요청",
+      "401": "미인증",
+      "403": "접근 거부",
+      "404": "찾을 수 없음",
+      "405": "메소드 불가능",
+      "408": "요청 타임아웃",
+      "429": "요청 너무 많음",
+      "500": "서버 내부 오류",
+      "502": "ゲ이트웨이 오류",
+      "503": "서비스 사용 불가",
+      "504": "ゲ이트웨이 타임아웃"
+    }
+  },
+  "browserInfo": {
+    "title": "브라우저 정보 확인",
+    "description": "현재 브라우저의 자세한 정보를 확인합니다.",
+    "os": "운영 체제",
+    "browser": "브라우저",
+    "version": "버전",
+    "engine": "엔진",
+    "device": "장치",
+    "screen": "화면 해상도",
+    "viewport": "뷰포트 크기",
+    "language": "언어",
+    "timezone": "시간대",
+    "cookieEnabled": "쿠키가 활성화되었습니다.",
+    "online": "온라인",
+    "cpu": "CPU 아키텍처",
+    "userAgent": "UserAgent",
+    "platform": "플랫폼",
+    "vendor": "브라우저 제조사",
+    "languages": "지원 언어",
+    "cookie": "쿠키",
+    "onlineStatus": "온라인 상태",
+    "doNotTrack": "추적하지 않음",
+    "touchPoints": "터치 포인트 수",
+    "enabled": "활성화됨",
+    "disabled": "비활성화됨",
+    "offline": "오프라인",
+    "hardwareInfo": "하드웨어 정보",
+    "cpuCores": "CPU 코어 수",
+    "cpuCoresValue": "{{count}} 개",
+    "deviceMemory": "장치 메모리",
+    "screenInfo": "화면 정보",
+    "availArea": "사용 가능한 영역",
+    "windowSize": "창 크기",
+    "pixelRatio": "디바이스 픽셀 비율",
+    "colorDepth": "색상 깊이",
+    "screenOrientation": "화면 방향",
+    "unknown": "알 수 없음",
+    "basicInfo": "기본 정보",
+    "networkInfo": "네트워크 정보",
+    "networkType": "네트워크 유형",
+    "downlink": "다운로드 대역폭",
+    "rtt": "RTT (왕복 지연 시간)",
+    "saveData": "데이터 절약 모드",
+    "batteryInfo": "배터리 정보",
+    "batteryLevel": "전력 수준",
+    "chargingStatus": "충전 상태",
+    "charging": "충전 중",
+    "notCharging": "충전 중지",
+    "timezoneInfo": "타임존 정보",
+    "utcOffset": "UTC 오프셋"
+  },
+  "viewSource": {
+    "title": "웹 페이지 소스 코드 보기",
+    "description": "웹 페이지의 소스 코드를 온라인으로 확인할 수 있습니다.",
+    "placeholder": "URL을 입력하세요, 예: https://example.com",
+    "fetch": "소스 코드 가져오기",
+    "urlEmpty": "URL을 입력해주세요",
+    "fetchFailed": "소스 코드 가져오기 실패",
+    "serverError": "서버 연결 실패",
+    "lineCount": "라인 수: {{count}}",
+    "copy": "소스 코드 복사",
+    "clear": "지우기",
+    "usage1": "전체 웹 페이지 URL을 입력하고 소스 코드를 가져옵니다.",
+    "usage2": "공개된 웹 페이지의 HTML 소스 코드를 확인할 수 있습니다.",
+    "usage3": "소스 코드를 분석하거나 다운로드할 수 있습니다.",
+    "usage4": "일부 웹 사이트는 보안 정책 때문에 소스 코드를 가져올 수 없습니다."
+  },
+  "urlEncode": {
+    "title": "URL 인코딩/디코딩",
+    "description": "온라인 URL 인코딩 및 디코딩 도구",
+    "encode": "인코딩",
+    "decode": "디코딩",
+    "placeholder": "변환할 내용을 입력하세요...",
+    "result": "결과",
+    "error": "인코딩/디코딩 실패"
+  },
+  "htmlEntity": {
+    "title": "HTML 엔티티 인코딩/디코딩",
+    "description": "온라인 HTML 엔티티 인코딩 및 디코딩 도구",
+    "encode": "인코딩",
+    "decode": "디코딩",
+    "placeholder": "변환할 내용을 입력하세요...",
+    "result": "결과"
+  },
+  "jsMinify": {
+    "title": "JS 압축 및 포맷팅",
+    "description": "온라인 JavaScript 코드 압축 및 아름답게 만드는 도구",
+    "minify": "압축",
+    "beautify": "아름답게 만드기",
+    "placeholder": "JavaScript 코드를 붙여넣으세요...",
+    "result": "처리 결과",
+    "error": "코드 처리 실패"
+  },
+  "cssMinify": {
+    "title": "CSS 압축 및 포맷팅",
+    "description": "온라인 CSS 코드 압축 및 아름답게 만드는 도구",
+    "minify": "압축",
+    "beautify": "아름답게 만드기",
+    "placeholder": "CSS 코드를 붙여넣으세요...",
+    "result": "처리 결과",
+    "error": "코드 처리 실패"
+  },
+  "pages": {
+    "sslCheck": {
+      "title": "SSL 검증",
+      "description": "SSL 인증서 확인",
+      "enterDomain": "도메인 입력",
+      "checkFailed": "확인 실패",
+      "serverConnectionFailed": "서버 연결 실패",
+      "inputPlaceholder": "예를 들어: example.com 입력하세요",
+      "check": "확인",
+      "statusExpired": "만료됨",
+      "statusExpiringSoon": "임박함",
+      "statusValid": "유효함",
+      "statusProblem": "문제 있음",
+      "expiredDays": "{{count}}일 만료됨",
+      "remainingDays": "{{count}}일 남음",
+      "warning": "경고: {{message}}",
+      "protocol": "프로토콜",
+      "validityPeriod": "유효 기간",
+      "validFrom": "시작일",
+      "validTo": "종료일",
+      "certificateInfo": "인증서 정보",
+      "subject": "주체 (Subject)",
+      "issuer": "발급자 (Issuer)",
+      "commonName": "공통 이름 (CN)",
+      "organization": " организация (O)",
+      "organizationUnit": " 조직 단위 (OU)",
+      "country": " 국가 (C)",
+      "subjectAltNames": "대체 이름 (SAN) - {{count}} 개",
+      "technicalDetails": "기술적 세부사항",
+      "serialNumber": "시리얼 번호",
+      "fingerprintSha1": "SHA-1 지문",
+      "fingerprintSha256": "SHA-256 지문",
+      "cipherSuite": "암호화 대안",
+      "infoTitle": "SSL 정보",
+      "infoItems": [
+        "SSL 서버 상태",
+        "SSL 버전",
+        "유효 기간",
+        "주제 대안 이름(SAN)은 인증서가 적용되는 도메인을 나열합니다.\n"
+      ]
+    },
+    "gzipCheck": {
+      "title": "Gzip 압축 확인",
+      "description": "Gzip / Deflate / Brotli 압축 지원 여부를 확인합니다. 입력하세요",
+      "enterUrl": "URL 입력",
+      "checkFailed": "확인 실패",
+      "serverConnectionFailed": "서버 연결 실패",
+      "inputPlaceholder": "URL을 입력하세요. 예를 들어: https://example.com\n",
+      "check": "확인",
+      "enabled": "활성화",
+      "disabled": "비활성화",
+      "compressionType": "압축 유형: {{type}}",
+      "enableSuggestion": "Gzip 활성화 제안",
+      "supportTitle": "지원 정보",
+      "gzipDescription": "Gzip 압축 설명",
+      "deflateDescription": "Deflate 압축 설명",
+      "brotliDescription": "Brotli 압축 설명",
+      "effectTitle": "효과",
+      "originalSize": "원본 크기",
+      "compressedSize": "압축된 크기",
+      "ratio": "비율",
+      "savedTransfer": "{{value}} 바이트 절약",
+      "detailsTitle": "세부 정보",
+      "whyTitle": "Gzip 사용 이유",
+      "whyItems": [
+        "60-80%의 데이터 절약",
+        "빠른 페이지 로드 속도",
+        "SEO 최적화",
+        "모바일 및 휴대 기기에서의 성능 개선"
+      ]
+    },
+    "dnsLookupEnhanced": {
+      "title": "고급 DNS 검색",
+      "description": "고급 DNS 검색을 통해 도메인 정보 확인",
+      "enterDomain": "도메인 입력",
+      "lookupFailed": "검색 실패",
+      "serverConnectionFailed": "서버 연결 실패",
+      "inputPlaceholder": "예를 들어: example.com 입력하세요",
+      "lookup": "검색",
+      "priority": "우선순위: {{value}}",
+      "dnsTypes": [
+        {
+          "value": "ALL",
+          "label": "전체"
+        },
+        {
+          "value": "A",
+          "label": "A 타입",
+          "desc": "IPv4 주소"
+        },
+        {
+          "value": "AAAA",
+          "label": "AAAA 타입",
+          "desc": "IPv6 주소"
+        },
+        {
+          "value": "MX",
+          "label": "MX 타입",
+          "desc": "메일 서버"
+        },
+        {
+          "value": "TXT",
+          "label": "TXT 레코드\n",
+          "desc": "텍스트 데이터\n"
+        },
+        {
+          "value": "CNAME",
+          "label": "CNAME 레코드\n",
+          "desc": "대체 레코드\n"
+        },
+        {
+          "value": "NS",
+          "label": "NS 레코드\n",
+          "desc": "네임 서버\n"
+        },
+        {
+          "value": "SOA",
+          "label": "SOA 레코드\n",
+          "desc": "권위적 시작\n"
+        }
+      ],
+      "foundRecords": "{{count}}개의 레코드를 찾았습니다.\n",
+      "queryTime": "쿼리 시간: {{time}}\n",
+      "virtualScrollEnabled": "가상 스크롤을 사용\n",
+      "recordCount": "{{count}}개의 레코드\n",
+      "virtualScrollTag": "최적화 렌더링\n",
+      "noRecords": "DNS 레코드를 찾을 수 없음\n",
+      "performanceTitle": "성능 최적화\n",
+      "performanceItems": [
+        "DNS 조회 응답을 {{count}} 개의 기록이 있을 때만 가상화 렌더링 유지",
+        "적은 메모리 사용을 위해 보이는 행만 렌더링",
+        "이것은 결과 집합이 큰 경우 DOM의 지연을 피하는 데 도움이 됩니다",
+        "많은 기록이 있어도 경험은 여전히 반응형"
+      ]
+    },
+    "metaCheck": {
+      "title": "META 태그 검사",
+      "description": "웹 페이지에서 사용하는 META 태그 확인",
+      "enterUrl": "웹사이트 URL을 입력하세요",
+      "checkFailed": "검사 실패",
+      "urlLabel": "웹사이트 URL",
+      "inputPlaceholder": "example.com 또는 https://example.com",
+      "check": "검사",
+      "resultTitle": "검사 결과",
+      "totalCount": "{{count}}개의 META 태그를 찾음",
+      "groups": {
+        "pageTitle": "페이지 제목",
+        "httpEquiv": "HTTP-Equiv",
+        "charset": "문자 인코딩",
+        "basicMeta": "기본 META"
+      },
+      "emptyContent": "공백",
+      "infoTitle": "소개",
+      "infoItems": [
+        "이 도구는 제목 레이블, meta name 레이블, meta property 레이블(예: Open Graph) 및 meta http-equiv 레이블을 검사합니다",
+        "페이지의 SEO 관련 메타데이터를 빠르게 검토하는 데 도움이 됩니다",
+        "미지정된 정보 항목"
+      ]
+    },
+    "urlEncode": {
+      "title": "URL 인코딩",
+      "description": "URL을 안전하게 인코딩하고 디코딩하세요.",
+      "toolName": "URL 인코더",
+      "toolCategory": "유틸리티",
+      "convertFailed": "인코딩/디코딩 실패",
+      "copyFailed": "복사 실패",
+      "modeSelector": "모드 선택",
+      "typeSelector": "타입 선택",
+      "encode": "인코딩",
+      "decode": "디코딩",
+      "componentTitle": "인코딩/디코딩 컴포넌트",
+      "componentDescription": "URL을 안전하게 인코딩하고 디코딩하는 데 도움이 되는 컴포넌트입니다.",
+      "fullTitle": "전체 URL 인코딩",
+      "fullDescription": "URL 전체를 인코딩하여 안전하게 전송할 수 있습니다.",
+      "inputEncodeLabel": "인코딩 입력",
+      "inputDecodeLabel": "디코딩 입력 URL",
+      "clearInput": "입력 초기화",
+      "encodePlaceholder": "인코딩할 URL...",
+      "decodePlaceholder": "디코딩할 URL...",
+      "outputEncodeLabel": "인코딩 결과",
+      "outputDecodeLabel": "디코딩 결과",
+      "copyResult": "결과 복사",
+      "resultPlaceholder": "결과...",
+      "copied": "복사 완료",
+      "swap": "교환",
+      "swapInputOutput": "입력/출력 교환",
+      "infoTitle": "정보",
+      "componentModeTitle": "모드",
+      "componentModeDescription": "URL을 안전하게 인코딩하거나 디코딩하는 모드를 선택합니다.",
+      "componentExample": "예시：hello world → hello%20world",
+      "fullModeTitle": "전체 URL 인코딩",
+      "fullModeDescription": "URL 전체를 인코딩하여 안전하게 전송할 수 있습니다.",
+      "fullExample": "예시：https://example.com/路径 → https://example.com/%E8%B7%AF%E5%BE%84"
+    },
+    "htmlEntity": {
+      "title": "HTML 엔티티",
+      "description": "HTML 문자를 안전하게 인코딩하고 디코딩하세요.",
+      "toolName": "HTML 엔티티 변환기",
+      "toolCategory": "유틸리티",
+      "convertFailed": "변환 실패",
+      "copyFailed": "복사 실패",
+      "modeSelector": "모드 선택",
+      "switchToEncode": "인코딩 전환 (Alt+1)",
+      "switchToDecode": "디코딩 전환 (Alt+2)",
+      "encode": "인코딩",
+      "decode": "디코딩",
+      "encodeAll": "전체 인코딩",
+      "inputEncodeLabel": "입력 인코딩",
+      "inputDecodeLabel": "HTML 디코딩",
+      "clearInput": "초기화 (Ctrl+L)",
+      "encodePlaceholder": "HTML 인코딩...",
+      "decodePlaceholder": "HTML 디코딩...",
+      "inputDescriptionEncode": "HTML을 인코딩합니다.",
+      "inputDescriptionDecode": "HTML을 디코딩합니다.",
+      "outputEncodeLabel": "출력 인코딩",
+      "outputDecodeLabel": "출력 디코딩",
+      "copyResult": "복사 (Ctrl+C)",
+      "resultPlaceholder": "결과...",
+      "outputDescriptionEncode": "인코딩된 HTML",
+      "outputDescriptionDecode": "디코딩된 HTML",
+      "copied": "복사되었습니다.",
+      "executeEncode": "인코딩 (Ctrl+Enter)",
+      "executeDecode": "디코딩 (Ctrl+Enter)",
+      "swap": "교환",
+      "swapMode": "모드 교환 (Ctrl+S)",
+      "commonEntities": "공통 HTML 엔티티",
+      "space": "(스페이스)"
+    },
+    "jsMinify": {
+      "title": "JS 최소화",
+      "description": "JavaScript 코드를 최소화합니다.",
+      "toolName": "JavaScript 축소 / 진등",
+      "toolNameHistory": "JS 최소화",
+      "toolCategory": "유틸리티",
+      "processFailed": "처리 실패",
+      "copyFailed": "복사 실패",
+      "switchToMinify": "최소화 전환",
+      "switchToMinifyTitle": "최소화 전환 (Alt+1)",
+      "switchToBeautify": "다듬기 모드로 전환",
+      "switchToBeautifyTitle": "미리보기 모드로 전환 (Alt+2)",
+      "minify": "최소화",
+      "beautify": "Beautify",
+      "input": "입력",
+      "output": "출력",
+      "inputPlaceholder": "JavaScript 코드를 입력하세요...",
+      "inputAria": "JavaScript 코드",
+      "inputTitle": "Ctrl+Enter를 누르면 실행되고 Ctrl+L를 누르면 삭제됩니다",
+      "copyOutput": "복사",
+      "copyOutputTitle": "복사 (Ctrl+C)",
+      "resultPlaceholder": "결과...",
+      "outputAria": "JavaScript 코드",
+      "executeMinify": "압축",
+      "executeMinifyTitle": "JavaScript 압축 (Ctrl+Enter)",
+      "executeBeautify": "CSS 정리",
+      "executeBeautifyTitle": "JavaScript 정리 (Ctrl+Enter)",
+      "minifyCode": "압축",
+      "beautifyCode": "코드 정리",
+      "swap": "교환",
+      "swapTitle": "교환 (Ctrl+S)",
+      "clear": "클리어",
+      "clearTitle": "클리어 (Ctrl+L)",
+      "copied": "복사되었습니다.",
+      "infoTitle": "정보",
+      "infoItems": [
+        "코드 압축을 위한 최적화 알고리즘",
+        "코드의 가독성을 높이는 포맷팅 옵션",
+        "Terser 사용으로 인한 코드 압축"
+      ]
+    },
+    "cssMinify": {
+      "title": "CSS 압축 도구",
+      "description": "CSS 코드를 압축하고 최적화합니다.",
+      "toolName": "CSS 압축 도구",
+      "toolCategory": "유틸리티",
+      "processFailed": "프로세스 실패",
+      "copyFailed": "복사 실패",
+      "switchToMinify": "압축 모드로 전환",
+      "switchToMinifyTitle": "압축 모드로 전환 (Alt+1)",
+      "switchToBeautify": "포맷팅 모드로 전환",
+      "switchToBeautifyTitle": "포맷팅 모드로 전환 (Alt+2)",
+      "minify": "압축",
+      "beautify": "포맷팅",
+      "input": "입력",
+      "output": "출력",
+      "inputPlaceholder": "CSS 코드를 입력하세요...\n\n예시:\n.container {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  padding: 20px;\n}",
+      "inputAria": "CSS 코드",
+      "inputTitle": "Ctrl+Enter를 누르면 실행되고 Ctrl+L를 누르면 삭제됩니다",
+      "copyOutput": "복사하기",
+      "copyOutputTitle": "복사 (Ctrl+C)",
+      "resultPlaceholder": "결과가 여기에 표시됩니다...",
+      "outputAria": "CSS 결과",
+      "executeMinify": "압축 실행",
+      "executeMinifyTitle": "CSS 압축 (Ctrl+Enter)",
+      "executeBeautify": "CSS 정리",
+      "executeBeautifyTitle": "CSS 정리 (Ctrl+Enter)",
+      "minifyCode": "압축",
+      "beautifyCode": "코드 정리",
+      "swap": "교환",
+      "swapTitle": "교환 (Ctrl+S)",
+      "clear": "지우기",
+      "clearTitle": "지우기 (Ctrl+L)",
+      "copied": "복사되었습니다!",
+      "infoTitle": "정보",
+      "infoItems": [
+        "CSS 압축이 무엇인지 알아보세요.",
+        "CSS 코드를 어떻게 최적화할 수 있는지 알아보세요.",
+        "CSS를 HTTP 응답 헤더에 포함하는 방법을 알아보세요."
+      ]
+    },
+    "httpCodes": {
+      "title": "HTTP 상태 코드",
+      "description": "HTTP 요청/응답 상태 코드",
+      "searchPlaceholder": "검색...",
+      "noMatch": "일치하는 항목이 없습니다.",
+      "infoTitle": "HTTP 상태 코드 정보",
+      "infoItems": [
+        "1xx - 정보성 응답",
+        "2xx - 성공적인 응답",
+        "3xx - 리다이렉션 응답",
+        "4xx - 클라이언트 오류 응답",
+        "5xx - 서버 오류 응답"
+      ],
+      "categories": [
+        {
+          "id": "all",
+          "name": "전체",
+          "color": "bg-gray-100 text-gray-700"
+        },
+        {
+          "id": "1xx",
+          "name": "1xx 정보성",
+          "color": "bg-blue-100 text-blue-700"
+        },
+        {
+          "id": "2xx",
+          "name": "2xx 성공",
+          "color": "bg-green-100 text-green-700"
+        },
+        {
+          "id": "3xx",
+          "name": "3xx 리다이렉션",
+          "color": "bg-yellow-100 text-yellow-700"
+        },
+        {
+          "id": "4xx",
+          "name": "4xx 오류",
+          "color": "bg-orange-100 text-orange-700"
+        },
+        {
+          "id": "5xx",
+          "name": "5xx 오류",
+          "color": "bg-red-100 text-red-700"
+        }
+      ],
+      "codes": [
+        {
+          "code": 100,
+          "name": "계속",
+          "desc": "요청을 처리 중입니다.",
+          "category": "1xx"
+        },
+        {
+          "code": 101,
+          "name": "프로토콜 전환",
+          "desc": "서버가 요청된 프로토콜을 지원하지 않습니다.",
+          "category": "1xx"
+        },
+        {
+          "code": 102,
+          "name": "처리 중",
+          "desc": "서버가 요청을 처리 중입니다.",
+          "category": "1xx"
+        },
+        {
+          "code": 200,
+          "name": "OK",
+          "desc": "GET, POST 요청이 성공했습니다.",
+          "category": "2xx"
+        },
+        {
+          "code": 201,
+          "name": "생성됨",
+          "desc": "새 리소스가 생성되었습니다.",
+          "category": "2xx"
+        },
+        {
+          "code": 202,
+          "name": "수락됨",
+          "desc": "요청이 수락되었습니다.",
+          "category": "2xx"
+        },
+        {
+          "code": 203,
+          "name": "미인증 정보",
+          "desc": "메타데이터에 대한 미인증 정보를 제공합니다.",
+          "category": "2xx"
+        },
+        {
+          "code": 204,
+          "name": "내용 없음",
+          "desc": "요청한 내용이 없습니다.",
+          "category": "2xx"
+        },
+        {
+          "code": 205,
+          "name": "초기화",
+          "desc": "요청이 초기화되었습니다.",
+          "category": "2xx"
+        },
+        {
+          "code": 206,
+          "name": "부분적 내용",
+          "desc": "GET 요청의 일부 내용만 반환되었습니다.",
+          "category": "2xx"
+        },
+        {
+          "code": 300,
+          "name": "다중 선택",
+          "desc": "여러 선택지가 있습니다.",
+          "category": "3xx"
+        },
+        {
+          "code": 301,
+          "name": "영구적으로 이동됨",
+          "desc": "요청된 URI가 영구적으로 변경되었습니다.",
+          "category": "3xx"
+        },
+        {
+          "code": 302,
+          "name": "발견됨",
+          "desc": "요청된 URI를 찾을 수 있습니다.",
+          "category": "3xx"
+        },
+        {
+          "code": 303,
+          "name": "다른 위치에서 확인",
+          "desc": "GET 또는 POST 요청을 다른 위치로 리다이렉트합니다.",
+          "category": "3xx"
+        },
+        {
+          "code": 304,
+          "name": "변경되지 않음",
+          "desc": "요청된 자원은 변경되지 않았습니다.",
+          "category": "3xx"
+        },
+        {
+          "code": 307,
+          "name": "일시적 리다이렉트",
+          "desc": "GET 요청을 일시적으로 리다이렉트합니다.",
+          "category": "3xx"
+        },
+        {
+          "code": 308,
+          "name": "영구적 리다이렉트",
+          "desc": "요청된 URI를 영구적으로 리다이렉트합니다.",
+          "category": "3xx"
+        },
+        {
+          "code": 400,
+          "name": "잘못된 요청",
+          "desc": "요청이 올바르지 않습니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 401,
+          "name": "미인증",
+          "desc": "인증이 필요합니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 402,
+          "name": "결제 요구",
+          "desc": "결제가 필요합니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 403,
+          "name": "금지됨",
+          "desc": "접근이 거부되었습니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 404,
+          "name": "찾을 수 없음",
+          "desc": "요청한 자원을 찾을 수 없습니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 405,
+          "name": "지원되지 않는 메서드",
+          "desc": "사용된 HTTP 메서드는 지원되지 않습니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 406,
+          "name": "수락할 수 없는 콘텐츠",
+          "desc": "요청한 콘텐츠 형식을 서버가 수락할 수 없습니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 407,
+          "name": "프록시 인증 필요",
+          "desc": "서버 오류",
+          "category": "4xx"
+        },
+        {
+          "code": 408,
+          "name": "요청 시간 초과",
+          "desc": "서버가 요청을 처리하는데 너무 오래 걸렸습니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 409,
+          "name": "충돌",
+          "desc": "요청된 자원이 현재 상태와 충돌합니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 410,
+          "name": "없음",
+          "desc": "요청한 리소스는 더 이상 서버에서 사용할 수 없습니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 411,
+          "name": "필수 길이 지정",
+          "desc": "The server requires a valid Content-Length header.",
+          "category": "4xx"
+        },
+        {
+          "code": 412,
+          "name": "조건 실패",
+          "desc": "요청에 포함된 조건이 만족되지 않습니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 413,
+          "name": "페이로드가 너무 큽니다",
+          "desc": "요청 본문의 크기가 서버가 처리할 수 있는 범위를 초과했습니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 414,
+          "name": "URI가 너무 깁니다",
+          "desc": "요청 URI가 너무 깊어져서 처리할 수 없습니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 415,
+          "name": "지원하지 않는 미디어 타입",
+          "desc": "요청 본문의 미디어 타입이 지원되지 않습니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 418,
+          "name": "토레프트",
+          "desc": "서버가 차가운 차를 내려주지 않기 때문에 사용하는 유머러스한 상태 코드입니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 422,
+          "name": "처리할 수 없는 엔티티",
+          "desc": "요청된 리소스가 처리할 수 없는 상태입니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 429,
+          "name": "요청이 너무 많습니다",
+          "desc": "단시간 내에 너무 많은 요청을 보냈습니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 451,
+          "name": "법적 이유로 이용 불가능",
+          "desc": "해당 리소스는 법적인 이유로 이용할 수 없습니다.",
+          "category": "4xx"
+        },
+        {
+          "code": 500,
+          "name": "서버 오류",
+          "desc": "서버에서 예상치 못한 문제가 발생했습니다.",
+          "category": "5xx"
+        },
+        {
+          "code": 501,
+          "name": "미구현됨",
+          "desc": "미구현됨",
+          "category": "5xx"
+        },
+        {
+          "code": 502,
+          "name": "게이트웨이 오류",
+          "desc": "게이트웨이 오류",
+          "category": "5xx"
+        },
+        {
+          "code": 503,
+          "name": "서비스 사용 불가능",
+          "desc": "서비스 사용 불가능",
+          "category": "5xx"
+        },
+        {
+          "code": 504,
+          "name": "게이트웨이 타임아웃",
+          "desc": "게이트웨이 타임아웃",
+          "category": "5xx"
+        },
+        {
+          "code": 505,
+          "name": "지원되지 않는 HTTP 버전",
+          "desc": "지원되지 않는 HTTP 버전",
+          "category": "5xx"
+        }
+      ]
+    },
+    "phpReference": {
+      "title": "PHP 참조",
+      "description": "PHP에 대한 정보와 도움말",
+      "searchPlaceholder": "검색...",
+      "noMatch": "일치하는 결과 없음",
+      "infoTitle": "정보",
+      "infoDescription": "PHP의 기본 개념과 기능을 이해하고 시작하세요. PHP를 사용하여 웹 애플리케이션을 개발하는 방법을 배우세요.",
+      "categories": [
+        "기본",
+        "문자열",
+        "배열",
+        "제어 구조",
+        "오류 및 예외",
+        "JSON",
+        "날짜/시간",
+        "파일 시스템"
+      ],
+      "functions": [
+        {
+          "name": "strlen",
+          "desc": "문자열 길이",
+          "syntax": "strlen(string $string): int",
+          "category": "기본"
+        },
+        {
+          "name": "substr",
+          "desc": "부분 문자열 추출",
+          "syntax": "substr(string $string, int $offset, ?int $length = null): string",
+          "category": "문자열"
+        },
+        {
+          "name": "strpos",
+          "desc": "문자열 검색",
+          "syntax": "strpos(string $haystack, string $needle, int $offset = 0): int|false",
+          "category": "문자열 검색"
+        },
+        {
+          "name": "str_replace",
+          "desc": "문자열 교체",
+          "syntax": "str_replace(mixed $search, mixed $replace, mixed $subject): mixed",
+          "category": "문자열 처리"
+        },
+        {
+          "name": "explode",
+          "desc": "문자열 분할",
+          "syntax": "explode(string $separator, string $string, int $limit = PHP_INT_MAX): array",
+          "category": "문자열 처리"
+        },
+        {
+          "name": "implode",
+          "desc": "배열 결합",
+          "syntax": "implode(string $separator, array $array): string",
+          "category": "배열 처리"
+        },
+        {
+          "name": "trim",
+          "desc": "공백 제거",
+          "syntax": "trim(string $string, string $characters = \" \\n\\r\\t\\v\\x00\"): string",
+          "category": "문자열 처리"
+        },
+        {
+          "name": "strtolower",
+          "desc": "소문자 변환",
+          "syntax": "strtolower(string $string): string",
+          "category": "문자열 처리"
+        },
+        {
+          "name": "strtoupper",
+          "desc": "대문자 변환",
+          "syntax": "strtoupper(string $string): string",
+          "category": "문자열 처리"
+        },
+        {
+          "name": "sprintf",
+          "desc": "포맷 문자열 생성",
+          "syntax": "sprintf(string $format, mixed ...$values): string",
+          "category": "문자열 처리"
+        },
+        {
+          "name": "preg_match",
+          "desc": "정규표현식 일치 확인",
+          "syntax": "preg_match(string $pattern, string $subject, array &$matches = null): int|false",
+          "category": "정규표현식"
+        },
+        {
+          "name": "preg_replace",
+          "desc": "정규표현식으로 문자열 대체",
+          "syntax": "preg_replace(mixed $pattern, mixed $replacement, mixed $subject): mixed",
+          "category": "정규표현식"
+        },
+        {
+          "name": "count",
+          "desc": "요소 개수 계산",
+          "syntax": "count(Countable|array $value, int $mode = COUNT_NORMAL): int",
+          "category": "기본 함수"
+        },
+        {
+          "name": "array_push",
+          "desc": "배열 끝에 요소 추가",
+          "syntax": "array_push(array &$array, mixed ...$values): int",
+          "category": "기본 함수"
+        },
+        {
+          "name": "array_pop",
+          "desc": "배열에서 마지막 요소 제거",
+          "syntax": "array_pop(array &$array): mixed",
+          "category": "기본 함수"
+        },
+        {
+          "name": "array_merge",
+          "desc": "여러 배열 병합",
+          "syntax": "array_merge(array ...$arrays): array",
+          "category": "기본 함수"
+        },
+        {
+          "name": "array_keys",
+          "desc": "배열의 키 추출",
+          "syntax": "array_keys(array $array, mixed $filter_value, bool $strict = false): array",
+          "category": "기본 함수"
+        },
+        {
+          "name": "array_values",
+          "desc": "배열의 값 추출",
+          "syntax": "array_values(array $array): array",
+          "category": "기본 함수"
+        },
+        {
+          "name": "in_array",
+          "desc": "요소가 배열에 포함되어 있는지 확인",
+          "syntax": "in_array(mixed $needle, array $haystack, bool $strict = false): bool",
+          "category": "기본 함수"
+        },
+        {
+          "name": "array_search",
+          "desc": "요소의 키 검색",
+          "syntax": "array_search(mixed $needle, array $haystack, bool $strict = false): int|string|false",
+          "category": "기본 함수"
+        },
+        {
+          "name": "array_map",
+          "desc": "배열 각 요소에 콜백 함수 적용",
+          "syntax": "array_map(?callable $callback, array $array, array ...$arrays): array",
+          "category": "기본 함수"
+        },
+        {
+          "name": "array_filter",
+          "desc": "배열 필터링",
+          "syntax": "array_filter(array $array, ?callable $callback = null, int $mode = 0): array",
+          "category": "기본 함수"
+        },
+        {
+          "name": "sort",
+          "desc": "배열 정렬",
+          "syntax": "sort(array &$array, int $flags = SORT_REGULAR): bool",
+          "category": "Array"
+        },
+        {
+          "name": "usort",
+          "desc": "사용자 정의 함수로 배열 정렬",
+          "syntax": "usort(array &$array, callable $callback): bool",
+          "category": "Array"
+        },
+        {
+          "name": "file_get_contents",
+          "desc": "파일 내용 읽기",
+          "syntax": "file_get_contents(string $filename, ...): string|false",
+          "category": "File"
+        },
+        {
+          "name": "file_put_contents",
+          "desc": "파일 쓰기",
+          "syntax": "file_put_contents(string $filename, mixed $data, int $flags = 0): int|false",
+          "category": "File"
+        },
+        {
+          "name": "fopen",
+          "desc": "URL 열기",
+          "syntax": "fopen(string $filename, string $mode, ...): resource|false",
+          "category": "File"
+        },
+        {
+          "name": "fclose",
+          "desc": "스트림 닫기",
+          "syntax": "fclose(resource $stream): bool",
+          "category": "File"
+        },
+        {
+          "name": "fread",
+          "desc": "스트림에서 데이터 읽기",
+          "syntax": "fread(resource $stream, int $length): string|false",
+          "category": "File"
+        },
+        {
+          "name": "fwrite",
+          "desc": "스트림에 데이터 쓰기",
+          "syntax": "fwrite(resource $stream, string $data, ?int $length = null): int|false",
+          "category": "File"
+        },
+        {
+          "name": "file_exists",
+          "desc": "파일 존재 확인",
+          "syntax": "file_exists(string $filename): bool",
+          "category": "File"
+        },
+        {
+          "name": "is_file",
+          "desc": "주어진 경로가 파일인지 확인",
+          "syntax": "is_file(string $filename): bool",
+          "category": "File"
+        },
+        {
+          "name": "unlink",
+          "desc": "파일 삭제",
+          "syntax": "unlink(string $filename, ?resource $context = null): bool",
+          "category": "기타"
+        },
+        {
+          "name": "mkdir",
+          "desc": "디렉토리 생성",
+          "syntax": "mkdir(string $directory, int $permissions = 0777, bool $recursive = false): bool",
+          "category": "기타"
+        },
+        {
+          "name": "date",
+          "desc": "날짜와 시간 얻기",
+          "syntax": "date(string $format, ?int $timestamp = null): string",
+          "category": "기타"
+        },
+        {
+          "name": "time",
+          "desc": "현재 Unix 타임스탬프 얻기",
+          "syntax": "time(): int",
+          "category": "기타"
+        },
+        {
+          "name": "strtotime",
+          "desc": "문자열로 된 날짜/시간을 Unix 타임스탬프로 변환",
+          "syntax": "strtotime(string $datetime, ?int $baseTimestamp = null): int|false",
+          "category": "기타"
+        },
+        {
+          "name": "mktime",
+          "desc": "Unix 타임스탬프 생성",
+          "syntax": "mktime(int $hour, ?int $minute = null, ...): int|false",
+          "category": "기타"
+        },
+        {
+          "name": "date_create",
+          "desc": "DateTime 객체 생성",
+          "syntax": "date_create(string $datetime = \"now\", ?DateTimeZone $timezone = null): DateTime|false",
+          "category": "기타"
+        },
+        {
+          "name": "json_encode",
+          "desc": "PHP 값 JSON 문자열로 변환",
+          "syntax": "json_encode(mixed $value, int $flags = 0, int $depth = 512): string|false",
+          "category": "JSON"
+        },
+        {
+          "name": "json_decode",
+          "desc": "JSON 문자열을 PHP 값으로 변환",
+          "syntax": "json_decode(string $json, ?bool $associative = null, int $depth = 512): mixed",
+          "category": "JSON"
+        },
+        {
+          "name": "abs",
+          "desc": "절대값",
+          "syntax": "abs(int|float $num): int|float",
+          "category": "기타"
+        },
+        {
+          "name": "ceil",
+          "desc": "올림",
+          "syntax": "ceil(int|float $num): float",
+          "category": "수학 함수"
+        },
+        {
+          "name": "floor",
+          "desc": "주어진 숫자의 가장 작은 정수로 반올림합니다.",
+          "syntax": "floor(int|float $num): float",
+          "category": "수학 함수"
+        },
+        {
+          "name": "round",
+          "desc": "주어진 숫자를 지정된 소수점 자릿수까지 반올림합니다.",
+          "syntax": "round(int|float $num, int $precision = 0, int $mode = PHP_ROUND_HALF_UP): float",
+          "category": "수학 함수"
+        },
+        {
+          "name": "max",
+          "desc": "주어진 값들 중에서 가장 큰 값을 반환합니다.",
+          "syntax": "max(mixed $value, mixed ...$values): mixed",
+          "category": "기타 함수"
+        },
+        {
+          "name": "min",
+          "desc": "주어진 값들 중에서 가장 작은 값을 반환합니다.",
+          "syntax": "min(mixed $value, mixed ...$values): mixed",
+          "category": "기타 함수"
+        },
+        {
+          "name": "rand",
+          "desc": "지정된 범위 내에서 랜덤한 수를 생성합니다.",
+          "syntax": "rand(int $min, int $max): int",
+          "category": "랜덤 함수"
+        },
+        {
+          "name": "isset",
+          "desc": "변수가 설정되어 있는지 확인합니다.",
+          "syntax": "isset(mixed $var, mixed ...$vars): bool",
+          "category": "기타 함수"
+        },
+        {
+          "name": "empty",
+          "desc": "변수가 비어있는지 확인합니다.",
+          "syntax": "empty(mixed $var): bool",
+          "category": "기타 함수"
+        },
+        {
+          "name": "var_dump",
+          "desc": "변수의 구조와 내용을 출력합니다.",
+          "syntax": "var_dump(mixed $value, mixed ...$values): void",
+          "category": "디버깅 함수"
+        },
+        {
+          "name": "print_r",
+          "desc": "변수의 구조와 내용을 간단하게 출력합니다.",
+          "syntax": "print_r(mixed $value, bool $return = false): string|bool",
+          "category": "디버깅 함수"
+        },
+        {
+          "name": "gettype",
+          "desc": "변수의 데이터 타입을 반환합니다.",
+          "syntax": "gettype(mixed $value): string",
+          "category": "기타"
+        },
+        {
+          "name": "is_array",
+          "desc": "배열인지 확인합니다.",
+          "syntax": "is_array(mixed $value): bool",
+          "category": "기타"
+        },
+        {
+          "name": "is_string",
+          "desc": "문자열인지 확인합니다.",
+          "syntax": "is_string(mixed $value): bool",
+          "category": "기타"
+        },
+        {
+          "name": "is_numeric",
+          "desc": "숫자인지 확인합니다.",
+          "syntax": "is_numeric(mixed $value): bool",
+          "category": "기타"
+        }
+      ]
+    },
+    "cssBorderRadius": {
+      "title": "CSS 테두리 반지름",
+      "description": "Adjust border-radius values visually and generate CSS code",
+      "presetsLabel": "프리셋",
+      "preview": "미리보기",
+      "settings": "설정",
+      "linked": "연결됨",
+      "unlinked": "해제됨",
+      "corners": {
+        "topLeft": "상단 왼쪽",
+        "topRight": "상단 오른쪽",
+        "bottomLeft": "하단 왼쪽",
+        "bottomRight": "하단 오른쪽"
+      },
+      "elementColor": "요소 색상",
+      "codeTitle": "CSS 코드",
+      "copy": "복사",
+      "copied": "복사되었습니다",
+      "presets": [
+        {
+          "name": "모서리 둥근 모양",
+          "values": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "둥근 모양",
+          "values": [
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "name": "오val 모양",
+          "values": [
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        {
+          "name": "반원 모양",
+          "values": [
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        {
+          "name": "각각 다른 모양",
+          "values": [
+            50,
+            50,
+            50,
+            50
+          ]
+        },
+        {
+          "name": "대칭 모양",
+          "values": [
+            100,
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "name": "곡선 모양",
+          "values": [
+            16,
+            0,
+            0,
+            16
+          ]
+        },
+        {
+          "name": "삼각형 모양",
+          "values": [
+            0,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "name": "네각형 모양",
+          "values": [
+            16,
+            16,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "다각형 모양",
+          "values": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        {
+          "name": "직선 모양",
+          "values": [
+            16,
+            0,
+            16,
+            0
+          ]
+        },
+        {
+          "name": "Leaf",
+          "values": [
+            0,
+            50,
+            0,
+            50
+          ]
+        }
+      ]
+    },
+    "cssNeumorphism": {
+      "title": "네우모피즘 CSS 예제",
+      "description": "네우모피즘 디자인을 위한 CSS 예제",
+      "previewText": "미리보기",
+      "shapeTitle": "형태",
+      "shapeOptions": [
+        {
+          "value": "flat",
+          "label": "평평한"
+        },
+        {
+          "value": "concave",
+          "label": "오목한"
+        },
+        {
+          "value": "convex",
+          "label": "볼록한"
+        },
+        {
+          "value": "pressed",
+          "label": "눌린"
+        }
+      ],
+      "colorTitle": "색상",
+      "presetColors": "예제 색상",
+      "colorPresets": [
+        {
+          "color": "#e0e5ec",
+          "name": "하얀색"
+        },
+        {
+          "color": "#f0f0f3",
+          "name": "회색"
+        },
+        {
+          "color": "#d1d9e6",
+          "name": "진한 회색"
+        },
+        {
+          "color": "#e8dfd5",
+          "name": "연한 노란색"
+        },
+        {
+          "color": "#dfe6e9",
+          "name": "투명한 회색"
+        },
+        {
+          "color": "#ffeaa7",
+          "name": "노란색"
+        },
+        {
+          "color": "#dfe4ea",
+          "name": "파란색"
+        },
+        {
+          "color": "#f8e1e7",
+          "name": "분홍색"
+        },
+        {
+          "color": "#d5f5e3",
+          "name": "초록색"
+        },
+        {
+          "color": "#e8daef",
+          "name": "보라색"
+        }
+      ],
+      "backgroundColor": "배경색",
+      "lightColor": "밝은 색상",
+      "darkColor": "어두운 색상",
+      "sliderTitle": "크기 조절",
+      "size": "크기",
+      "radius": "반경",
+      "distance": "거리",
+      "blur": "흐림",
+      "intensity": "강도",
+      "codeTitle": "CSS 뉴모피즘",
+      "copy": "복사",
+      "copied": "복사됨",
+      "infoTitle": "뉴모피즘 정보",
+      "infoDescription": "UI 디자인에 대한 뉴모피즘 효과를 이해하고 적용하는 방법을 설명합니다."
+    },
+    "cssTextShadow": {
+      "title": "CSS 텍스트 그림자",
+      "description": "Adjust text-shadow values visually and generate CSS code",
+      "defaultText": "텍스트",
+      "presetsLabel": "프리셋",
+      "textSettings": "텍스트 설정",
+      "previewText": "미리보기",
+      "fontSize": "글자 크기",
+      "textColor": "텍스트 색상",
+      "shadowPrefix": "{{index}} 번째 그림자",
+      "offsetX": "X 오프셋",
+      "offsetY": "Y 오프셋",
+      "blur": "흐림",
+      "opacity": "불투명도",
+      "color": "색상",
+      "addShadow": "그림자 추가",
+      "codeTitle": "CSS 코드",
+      "copy": "복사",
+      "copied": "복사됨",
+      "presets": [
+        {
+          "name": "기본",
+          "shadows": [
+            {
+              "id": 1,
+              "x": 2,
+              "y": 2,
+              "blur": 4,
+              "color": "#000000",
+              "opacity": 0.3
+            }
+          ]
+        },
+        {
+          "name": "초록",
+          "shadows": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "blur": 10,
+              "color": "#00ff00",
+              "opacity": 0.8
+            }
+          ]
+        },
+        {
+          "name": "분홍",
+          "shadows": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "blur": 5,
+              "color": "#ff00ff",
+              "opacity": 1
+            },
+            {
+              "id": 2,
+              "x": 0,
+              "y": 0,
+              "blur": 10,
+              "color": "#ff00ff",
+              "opacity": 0.8
+            },
+            {
+              "id": 3,
+              "x": 0,
+              "y": 0,
+              "blur": 20,
+              "color": "#ff00ff",
+              "opacity": 0.6
+            }
+          ]
+        },
+        {
+          "name": "회색",
+          "shadows": [
+            {
+              "id": 1,
+              "x": 1,
+              "y": 1,
+              "blur": 0,
+              "color": "#666666",
+              "opacity": 1
+            },
+            {
+              "id": 2,
+              "x": 2,
+              "y": 2,
+              "blur": 0,
+              "color": "#888888",
+              "opacity": 1
+            },
+            {
+              "id": 3,
+              "x": 3,
+              "y": 3,
+              "blur": 0,
+              "color": "#aaaaaa",
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "name": "다양한 색상",
+          "shadows": [
+            {
+              "id": 1,
+              "x": -1,
+              "y": -1,
+              "blur": 1,
+              "color": "#ffffff",
+              "opacity": 0.8
+            },
+            {
+              "id": 2,
+              "x": 1,
+              "y": 1,
+              "blur": 1,
+              "color": "#000000",
+              "opacity": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    "websocketTest": {
+      "title": "웹소켓 테스트",
+      "description": "웹소켓 연결 테스트",
+      "defaultUrl": "wss://echo.websocket.org",
+      "connectingTo": "{{url}}에 연결 중...",
+      "connectSuccess": "연결 성공",
+      "connectError": "연결 오류",
+      "connectionClosed": "연결 종료 (코드: {{code}})",
+      "connectFailed": "연결 실패: {{message}}",
+      "disconnecting": "해제 중...",
+      "urlPlaceholder": "웹소켓 URL 입력: wss://echo.websocket.org",
+      "disconnect": "해제",
+      "connecting": "연결 중...",
+      "connect": "연결",
+      "connected": "연결됨",
+      "notConnected": "미연결",
+      "messageLog": "메시지 로그",
+      "clear": "초기화",
+      "noMessages": "메시지 없음",
+      "messagePlaceholder": "메시지 입력... (엔터, Shift+엔터 사용)",
+      "infoTitle": "웹소켓 정보",
+      "infoItems": [
+        "The built-in echo service is useful for basic send/receive testing",
+        "ws://와 wss://의 차이점",
+        "엔터를 누르거나 Shift+엔터를 사용하여 메시지 입력",
+        "웹소켓 기본 사항"
+      ],
+      "examplesTitle": "예제",
+      "publicEcho": "공용 에코 서버",
+      "defaultTag": "기본"
+    },
+    "csrGenerator": {
+      "title": "CSR 생성기 및 확인기",
+      "description": "CSR 생성 도구",
+      "enterDomain": "도메인 입력",
+      "generateFailed": "생성 실패",
+      "parseFailed": "분석 실패",
+      "serverConnectionFailed": "서버 연결 실패",
+      "tabs": {
+        "generate": "CSR 생성",
+        "view": "CSR 보기"
+      },
+      "formTitle": "CSR 생성 양식",
+      "labels": {
+        "commonName": "도메인 (일반 이름)",
+        "organization": " организация",
+        "organizationUnit": "소속 단위",
+        "city": "도시",
+        "state": "주",
+        "country": "국가",
+        "email": "이메일",
+        "keySize": "키 크기"
+      },
+      "placeholders": {
+        "commonName": "예：www.example.com 또는 *.example.com",
+        "organization": "For example: Example Inc.",
+        "organizationUnit": "For example: IT Department",
+        "city": "For example: Beijing",
+        "state": "For example: Beijing",
+        "email": "예：admin@example.com",
+        "csr": "CSR의 내용을 붙여넣으세요. -----BEGIN CERTIFICATE REQUEST-----로 시작합니다"
+      },
+      "countries": [
+        {
+          "value": "CN",
+          "label": "CN - 중국"
+        },
+        {
+          "value": "US",
+          "label": "US - 미국"
+        },
+        {
+          "value": "JP",
+          "label": "JP - 일본"
+        },
+        {
+          "value": "KR",
+          "label": "KR - 한국"
+        },
+        {
+          "value": "GB",
+          "label": "GB - 영국"
+        },
+        {
+          "value": "DE",
+          "label": "DE - 독일"
+        },
+        {
+          "value": "FR",
+          "label": "FR - 프랑스"
+        },
+        {
+          "value": "SG",
+          "label": "SG - 싱가포르"
+        },
+        {
+          "value": "HK",
+          "label": "HK - 홍콩"
+        },
+        {
+          "value": "TW",
+          "label": "TW - 태국"
+        }
+      ],
+      "keySizes": [
+        {
+          "value": "2048",
+          "label": "2048 비트 (보안 높음)"
+        },
+        {
+          "value": "4096",
+          "label": "4096 비트 (최고 보안)"
+        }
+      ],
+      "generating": "생성 중...",
+      "generateAction": "CSR 생성",
+      "csrRequest": "CSR 요청",
+      "privateKey": "개인 키 (PEM 형식)",
+      "copy": "복사",
+      "copied": "복사됨",
+      "download": "다운로드",
+      "privateKeyWarning": "개인 키는 보안에 매우 중요합니다. 절대 공유하지 마세요.",
+      "inputCsr": "CSR 입력",
+      "parsing": "분석 중...",
+      "parseAction": "CSR 분석",
+      "csrInfo": "CSR 정보",
+      "infoItems": [
+        {
+          "label": "공통 이름 (CN)",
+          "key": "commonName"
+        },
+        {
+          "label": " организация (O)",
+          "key": "organization"
+        },
+        {
+          "label": "조직 단위 (OU)",
+          "key": "organizationUnit"
+        },
+        {
+          "label": "도시 (L)",
+          "key": "city"
+        },
+        {
+          "label": "주 (ST)",
+          "key": "state"
+        },
+        {
+          "label": "국가 (C)",
+          "key": "country"
+        },
+        {
+          "label": "이메일",
+          "key": "email"
+        },
+        {
+          "label": "키 알고리즘",
+          "key": "keyAlgorithm"
+        },
+        {
+          "label": "키 크기",
+          "key": "keySize"
+        },
+        {
+          "label": "서명 알고리즘",
+          "key": "signatureAlgorithm"
+        }
+      ],
+      "keySizeValue": "{{value}} 비트",
+      "aboutTitle": "CSR에 대해 알아보기",
+      "aboutDescription": "CSR(Certificate Signing Request)는 SSL/TLS 인증서 발급을 위해 인증기관(CA)에 보내는 인코딩된 파일입니다. 이 파일에는 도메인과 조직에 대한 정보가 포함되어 있으며, CSR과 일치하는 공개키와 함께 개인키도 포함됩니다. 검증 후 CA는 CSR을 사용하여 SSL 인증서를 발급합니다"
+    },
+    "metaGenerator": {
+      "title": "Meta 데이터 생성",
+      "description": "SEO 및 Meta 데이터 최적화",
+      "basicInfo": "기본 정보",
+      "socialMedia": "소셜 미디어 (오픈 그래프)",
+      "generatedCode": "생성된 코드",
+      "copy": "복사",
+      "copied": "복사됨",
+      "searchPreview": "검색 미리보기",
+      "searchPreviewTitleFallback": "검색 미리보기 제목 없음",
+      "searchPreviewDescriptionFallback": "검색 미리보기 설명 없음...",
+      "socialPreview": "소셜 미디어 미리보기",
+      "socialPreviewTitleFallback": "제목 없음",
+      "socialPreviewDescriptionFallback": "설명 없음",
+      "labels": {
+        "title": "제목",
+        "description": "설명",
+        "keywords": "키워드",
+        "author": "저자",
+        "robots": "로봇 지시",
+        "ogTitle": "OG 제목",
+        "ogDescription": "OG 설명",
+        "ogImage": "OG 이미지 URL",
+        "ogUrl": "OG URL",
+        "twitterCard": "Twitter 카드"
+      },
+      "placeholders": {
+        "title": "제목 입력",
+        "description": "설명 입력 (150자 이내)",
+        "keywords": "키워드 입력 (예: 키워드1, 키워드2, 키워드3)",
+        "author": "저자 입력",
+        "ogTitle": "OG 제목 입력",
+        "ogDescription": "OG 설명 입력",
+        "ogImage": "https://example.com/image.jpg",
+        "ogUrl": "https://example.com/page"
+      },
+      "robotsOptions": [
+        {
+          "value": "검색 엔진 등록, 팔로우",
+          "label": "인덱싱 및 따르기"
+        },
+        {
+          "value": "인덱싱, 따르지 않음",
+          "label": "인덱싱만"
+        },
+        {
+          "value": "noindex, 따름",
+          "label": "따르기만"
+        },
+        {
+          "value": "noindex，nofollow",
+          "label": "인덱싱 및 따르기 금지"
+        }
+      ],
+      "twitterOptions": [
+        {
+          "value": "summary",
+          "label": "요약"
+        },
+        {
+          "value": "summary_large_image",
+          "label": "대형 이미지 요약"
+        },
+        {
+          "value": "player",
+          "label": "플레이어"
+        }
+      ]
+    },
+    "toolHistoryDemo": {
+      "confirmClear": "이력 모두 삭제하시겠습니까?",
+      "exportTitle": "내보내기",
+      "usageCount": "사용 횟수: {{count}}",
+      "lastUsed": "{{time}}에 마지막으로 사용됨",
+      "favorite": "{{value}}를 즐겨찾기로 설정",
+      "yes": "네",
+      "no": "아니요",
+      "exportFailed": "내보내기 실패",
+      "tabs": {
+        "overview": "개요",
+        "history": "이력",
+        "favorites": "즐겨찾기",
+        "analytics": "분석"
+      },
+      "loading": "로딩 중...",
+      "loadFailed": "로드 실패: {{error}}",
+      "title": "도구 이력",
+      "description": "도구의 사용 이력을 관리하고 분석합니다.",
+      "export": "내보내기",
+      "clear": "지우기",
+      "searchPlaceholder": "검색...",
+      "stats": {
+        "totalTools": "총 도구 수",
+        "totalUsage": "총 사용 횟수",
+        "favoriteTools": "즐겨찾은 도구 수",
+        "averageUsage": "평균 사용 횟수"
+      },
+      "favoriteToolsTitle": "즐겨찾은 도구",
+      "favoriteToolsDescription": "자주 사용하는 도구를 여기에 표시합니다.",
+      "noFavoriteTools": "즐겨찾은 도구가 없습니다.",
+      "mostUsed": "가장 자주 사용한 도구",
+      "timesUsed": "Used {{count}} times",
+      "recentActivity": "최근 활동",
+      "exportDialogTitle": "내보내기 대화 상자",
+      "exportDialogDescription": "선택한 형식으로 내보냅니다.",
+      "formats": {
+        "json": {
+          "title": "JSON 형식",
+          "description": "구조화된 데이터를 저장합니다."
+        },
+        "csv": {
+          "title": "CSV 형식",
+          "description": "Excel 같은 엑셀 테이블에 적합"
+        },
+        "txt": {
+          "title": "TXT 형식",
+          "description": "순수 텍스트 파일입니다."
+        }
+      },
+      "cancel": "취소"
+    },
+    "userAgentParser": {
+      "title": "User-Agent Parser",
+      "description": "User-Agent 문자열을 분석하여 브라우저, 시스템 및 장치 정보를 식별합니다",
+      "label": "User-Agent string",
+      "useCurrent": "현재 브라우저 사용",
+      "inputPlaceholder": "Enter a User-Agent string...",
+      "parse": "유저 에이전트 분석",
+      "unknownBrowser": "알 수 없는 브라우저",
+      "unknown": "알 수 없음",
+      "deviceTypes": {
+        "mobile": "모바일",
+        "tablet": "태블릿",
+        "desktop": "데스크톱"
+      },
+      "browserInfo": "브라우저 정보",
+      "browser": "브라우저",
+      "version": "버전",
+      "majorVersion": "주요 버전",
+      "operatingSystem": "운영 체제",
+      "system": "시스템",
+      "deviceInfo": "기기 정보",
+      "type": "타입",
+      "vendor": "제조사",
+      "model": "모델",
+      "engineAndCpu": "엔진 및 CPU",
+      "engine": "엔진",
+      "engineVersion": "엔진 버전",
+      "cpuArchitecture": "CPU 아키텍처",
+      "examplesTitle": "Example User-Agent strings"
+    },
+    "cssBoxShadow": {
+      "title": "DIV 박스 그림자",
+      "description": "Adjust box-shadow values visually and generate CSS code",
+      "preview": "미리보기",
+      "basicSettings": "기본 설정",
+      "backgroundColor": "배경색",
+      "boxColor": "박스 색상",
+      "borderRadius": "테두리 반지름",
+      "shadowPrefix": "{{index}} 번째 그림자",
+      "inset": "내부",
+      "offsetX": "X 오프셋",
+      "offsetY": "Y 오프셋",
+      "blur": "흐림",
+      "spread": "확산",
+      "opacity": "불투명도",
+      "color": "색상",
+      "addShadow": "그림자 추가",
+      "codeTitle": "CSS 코드",
+      "copy": "복사",
+      "copied": "복사됨"
+    },
+    "cssGlassmorphism": {
+      "title": "CSS 고글라스 모피즘",
+      "description": "고글라스 모피즘 효과를 위한 CSS 사용 방법",
+      "cardTitle": "고글라스 모피즘",
+      "cardDescription": "고글라스 모피즘을 사용한 UI 디자인의 원리와 적용 방법",
+      "adjustTitle": "조정",
+      "blur": "흐림",
+      "transparency": "투명도",
+      "saturation": "채도",
+      "borderRadius": "테두리 반지름",
+      "borderOpacity": "테두리 투명도",
+      "codeTitle": "CSS 코드",
+      "copy": "복사",
+      "copied": "복사됨",
+      "infoTitle": "정보",
+      "infoDescription": "backdrop-filter 속성은 현대적인 브라우저의 지원이 필요합니다. Firefox는 추가 설정이 필요할 수 있으며, Safari는 -webkit- 프리픽스가 필요할 수 있습니다. 지원하지 않는 브라우저에 대해 우아한 후퇴를 고려해주세요"
+    },
+    "desktopShortcut": {
+      "title": "데스크톱 단축기",
+      "description": "웹사이트에 대한 데스크톱 단축기를 만드는 방법",
+      "enterUrl": "URL 입력",
+      "enterName": "단축기 이름 입력",
+      "redirectingTo": "Opening {{name}}...",
+      "urlLabel": "URL",
+      "urlPlaceholder": "예: example.com 또는 https://example.com",
+      "nameLabel": "단축기 이름",
+      "namePlaceholder": "예: Google",
+      "downloadUrlFile": "URL 파일 (.url)",
+      "downloadHtmlFile": "다운로드 .html 파일",
+      "infoTitle": "정보",
+      "urlFileDesc": ".url 파일은 Windows 네트워크 단축키 파일이며, 일반적으로 기본 브라우저에서 대상 웹사이트가 직접 열립니다",
+      "htmlFileDesc": ".html 파일은 Windows, macOS, Linux에서도 일반적으로 사용되며, 간단한 웹사이트 단축키로 사용될 수 있습니다",
+      "afterDownload": "다운로드 후 실행"
+    },
+    "htmlPreview": {
+      "title": "HTML 코드 디버깅 미리보기",
+      "description": "온라인으로 HTML 코드를 작성하고 미리보기",
+      "defaultMessage": "HTML 코드 디버깅 미리보기 도구를 사용해 주세요.",
+      "editorTitle": "HTML 코드",
+      "clear": "초기화",
+      "editorPlaceholder": "여기에 HTML 코드를 입력하세요...",
+      "previewTitle": "미리보기",
+      "run": "실행",
+      "fullscreen": "전체 화면",
+      "exitFullscreen": "전체 화면 종료",
+      "usageTitle": "사용 방법",
+      "usageItems": [
+        " 왼쪽 에디터에 전체 HTML 코드를 입력하세요.",
+        " \"실행\" 버튼을 클릭하여 미리보기를 확인하세요.",
+        "내장 CSS와 JavaScript는 지원됩니다",
+        "코드는 샌드박스 환경에서 실행되므로 안전합니다."
+      ]
+    },
+    "pageRefresh": {
+      "title": "웹 페이지 주기적 새로고침",
+      "description": "지정된 웹 페이지를 온라인으로 주기적으로 새로고침",
+      "urlRequired": "URL을 입력하세요.",
+      "urlPlaceholder": "예: https://example.com",
+      "seconds": "초",
+      "start": "시작",
+      "stop": "중단",
+      "quickSet": "빠른 설정:",
+      "secondsValue": "{{count}}초",
+      "minutesValue": "{{count}}분",
+      "running": "실행 중",
+      "refreshIn": "{{count}} 초 후 새로고침",
+      "refreshedCount": "{{count}}번 새로고침됨",
+      "lastRefresh": "마지막 새로고침: {{time}}",
+      "previewTitle": "페이지 미리보기",
+      "previewPlaceholder": "URL을 입력하면 미리보기가 시작됩니다.",
+      "usageTitle": "사용 방법",
+      "usageItems": [
+        "새로고침할 웹 페이지의 URL과 간격을 설정하세요.",
+        " \"시작\" 버튼을 클릭하여 주기적 새로고침을 시작하세요.",
+        "일부 웹 사이트는 보안 정책 때문에 iframe 내에서 표시할 수 없습니다.",
+        "페이지 변경 모니터링, 로그인 상태 유지 등 시나리오에 적합합니다."
+      ]
+    },
+    "pxToRem": {
+      "title": "CSS에서 PX 일괄 변환 도구",
+      "description": "CSS 코드 내의 PX 단위를 REM 단위로 대량 변환",
+      "baseFontSize": "루트 폰트 크기",
+      "precision": "소수점 자릿수",
+      "precisionOptions": {
+        "2": "2자리",
+        "3": "3자리",
+        "4": "4자리",
+        "5": "5자리"
+      },
+      "inputLabel": "CSS 코드 입력",
+      "convertToRem": "PX → REM",
+      "convertToPx": "REM → PX",
+      "outputLabel": "변환 결과",
+      "copy": "복사",
+      "copied": "복사되었습니다.",
+      "outputPlaceholder": "변환 결과는 여기에 표시됩니다...",
+      "quickReferenceTitle": "빠른 참조표 (기준: {{baseSize}}px)",
+      "whyUseRem": "왜 REM을 사용해야 하나요?",
+      "infoItems": [
+        "REM은 루트 요소(html)의 폰트 크기에 대한 단위입니다.",
+        "REM을 사용하면 전체 사이트의 폰트 크기를 일관되게 조정할 수 있습니다.",
+        "반응형 디자인과 장애물 접근성을 향상시키는데 도움이 됩니다."
+      ],
+      "formula": "공식: rem = px / {{baseSize}}"
+    },
+    "shieldBadge": {
+      "title": "배지 생성기",
+      "description": "SVG 배지를 온라인으로 생성",
+      "downloadFailed": "다운로드 실패했습니다. 잠시 후 다시 시도해주세요.",
+      "basicSettings": "기본 설정",
+      "labelField": "라벨 (Label)",
+      "messageField": "내용 (Message)",
+      "color": "색상",
+      "style": "스타일",
+      "logoSettings": "로고 설정",
+      "logo": "로고",
+      "none": "없음",
+      "logoColor": "로고 색상",
+      "preview": "미리보기",
+      "downloadSvg": "SVG 다운로드",
+      "codeTitle": "코드",
+      "copiedToClipboard": "클립보드에 복사되었습니다."
+    },
+    "robotsGenerator": {
+      "title": "robots.txt 생성기",
+      "description": "온라인으로 robots.txt 파일 생성",
+      "templatesLabel": "빠른 템플릿:",
+      "templates": {
+        "allowAll": "모두 허용",
+        "blockAll": "모두 차단",
+        "standard": "표준 설정"
+      },
+      "ruleTitle": "규칙 {{index}}",
+      "userAgents": {
+        "all": "* (모든 스크래퍼)",
+        "baidu": "Baiduspider (바이두)",
+        "sogou": "Sogou (소고)"
+      },
+      "disallow": "Disallow (금지된 경로)",
+      "allow": "Allow (허용된 경로)",
+      "add": "추가",
+      "addRule": "규칙 추가",
+      "otherSettings": "기타 설정",
+      "sitemapUrl": "사이트맵 URL",
+      "crawlDelay": "크롤링 지연 (초)",
+      "preview": "robots.txt 파일 미리보기",
+      "copy": "복사",
+      "copied": "복사됨",
+      "saveTip": "이 파일을 저장하여 REM 파일을 사이트 루트 폴더에 배치하세요"
+    },
+    "emailEncrypt": {
+      "title": "온라인 이메일 주소 암호화",
+      "description": "스파이더가 이메일 주소를 수집하지 못하게 하세요",
+      "inputLabel": "이메일 주소 입력",
+      "copy": "복사",
+      "copied": "복사됨",
+      "infoTitle": "왜 이메일 주소를 암호화해야 하나요?",
+      "infoItems": [
+        "스파이더를 통해 불필요한 메일 발송자를 차단합니다",
+        "암호화된 이메일은 브라우저에서 정상적으로 표시되지만 스파이더는 인식하기 어렵습니다",
+        "여러 가지 암호화 방법을 조합하여 보안성을 향상시킬 수 있습니다",
+        "서버 측의 스팸 방지 대책도 함께 사용하는 것이 좋습니다"
+      ],
+      "results": {
+        "unicodeDecimal": {
+          "name": "Unicode 십진수 인코딩",
+          "description": "문자열을 십진수 Unicode 인코딩으로 변환합니다"
+        },
+        "unicodeHex": {
+          "name": "Unicode 십육진수 인코딩",
+          "description": "문자열을 십육진수 Unicode 인코딩으로 변환합니다"
+        },
+        "javascript": {
+          "name": "JavaScript 인코딩",
+          "description": "JavaScript를 사용하여 동적으로 이메일을 출력합니다"
+        },
+        "mailto": {
+          "name": "Mailto 링크",
+          "description": "암호화된 mailto 링크를 생성합니다"
+        },
+        "cssReverse": {
+          "name": "CSS 역방향 표시",
+          "description": "CSS를 사용하여 텍스트를 역방향으로 표시합니다"
+        }
+      }
+    },
+    "workerDemo": {
+      "title": "Web Worker 성능 예시",
+      "description": "웹 워커와 메인 스레드 간의 계산 성능 비교",
+      "invalidInteger": "유효한 양의 정수를 입력해주세요",
+      "workerError": "Worker 계산 오류:",
+      "notice": "참고",
+      "settingsTitle": "계산 설정",
+      "inputLabel": "입력 값",
+      "inputPlaceholder": "양의 정수를 입력하세요",
+      "operationLabel": "계산 유형",
+      "operations": {
+        "factorial": "팩토리얼 (n!)",
+        "fibonacci": "피보나치 수열",
+        "prime": "소수 판별",
+        "factorization": "소인수 분해"
+      },
+      "workerCalculate": "웹 워커를 사용하여 계산 수행",
+      "mainThreadCalculate": "메인 스레드 계산",
+      "comparisonTitle": "성능 비교",
+      "workerResult": "웹 워커 결과",
+      "mainThreadResult": "주요 쓰레드 결과",
+      "resultLabel": "결과:",
+      "timeLabel": "계산 시간:",
+      "calculating": "계산 중...",
+      "emptyState": "위의 버튼을 클릭하여 계산 시작",
+      "infoTitle": "왜 웹 워커를 사용할까요?",
+      "workerFeaturesTitle": "웹 워커 특성",
+      "workerFeatures": [
+        "백그라운드 쓰레드에서 실행하여 주요 쓰레드를 차단하지 않음",
+        "복잡한 계산 작업에 적합함",
+        "UI 반응성 유지",
+        "병렬 계산 지원"
+      ],
+      "useCasesTitle": "사용 예시",
+      "useCases": [
+        "대량 데이터 처리",
+        "복잡한 알고리즘 계산",
+        "이미지 처리",
+        "암호화/복호화 연산"
+      ]
+    },
+    "jsDebug": {
+      "title": "JavaScript 코드 디버깅",
+      "description": "온라인으로 JavaScript 코드 실행 및 디버깅",
+      "defaultCode": "// 여기에 JavaScript 코드를 작성하세요\nconsole.log(\"안녕하세요, 월드!\");\n\n// 예시: 배열 연산\nconst numbers = [1, 2, 3, 4, 5];\nconst doubled = numbers.map(n => n * 2);\nconsole.log(\"원래 배열:\", numbers);\nconsole.log(\"배열을 두 배로:\", doubled);\n\n// 예시: 객체\nconst user = {\n  name: \"장삼\",\n  age: 25,\n  city: \"북경\"\n};\nconsole.log(\"사용자 정보:\", user);\n\n// 예시: 비동기 작업\nsetTimeout(() => {\n  console.log(\"1초 후 실행\");\n}, 1000);",
+      "editorTitle": "JavaScript 코드",
+      "copy": "복사",
+      "copied": "복사 완료!",
+      "clear": "비우기",
+      "placeholder": "여기에 JavaScript 코드 입력...",
+      "run": "코드 실행",
+      "consoleTitle": "콘솔 출력",
+      "consolePlaceholder": "콘솔 출력은 여기에 표시됩니다...",
+      "usageTitle": "사용 방법",
+      "usageItems": [
+        "console.log(), console.error(), console.warn() 사용하여 메시지 출력",
+        "ES6+ 문법(화살표 함수, 구조 분해, 템플릿 문자열 등) 지원",
+        "setTimeout과 Promise와 같은 비동기 작업을 지원합니다",
+        "코드는 샌드박스 환경에서 실행되므로 DOM이나 외부 리소스에 접근할 수 없습니다"
+      ]
+    },
+    "formValidationDemo": {
+      "title": "폼 검증 예시",
+      "description": "실시간 검증, 오류 메시지 표시, 데이터 정리 등을 포함한 전체적인 폼 검증 기능 보여주기",
+      "validation": {
+        "username": "사용자 이름은 영문, 숫자, 언더바로 이루어져야 하며 길이는 3~20자 사이",
+        "phone": "유효한 전화번호를 입력하세요",
+        "age": "나이는 1~120 사이의 숫자여야 합니다",
+        "idCard": "유효한 주민등록번호를 입력하세요",
+        "address": "주소 길이는 최대 200자 이하로 입력해야 합니다",
+        "bio": "개인 소개 길이가 500자 이하로 입력해주세요."
+      },
+      "submitSuccess": "폼 검증 성공! 제출된 데이터:",
+      "quickTestTitle": "빠른 검증 테스트",
+      "quickLabels": {
+        "email": "이메일 검증",
+        "phone": "전화번호 검증",
+        "url": "URL 검증"
+      },
+      "quickPlaceholders": {
+        "email": "이메일 주소를 입력하세요.",
+        "phone": "전화번호를 입력하세요.",
+        "url": "웹사이트 URL을 입력하세요."
+      },
+      "valid": "✅ 유효",
+      "invalid": "❌ 무효",
+      "formTitle": "완전한 폼 검증",
+      "placeholders": {
+        "username": "사용자 이름 (문자, 숫자, 언더바)",
+        "email": "이메일 주소",
+        "phone": "전화번호",
+        "website": "개인 웹사이트 (선택적)",
+        "age": "나이",
+        "idCard": "주민등록번호",
+        "address": "상세 주소 (선택적)",
+        "bio": "개인 소개 (선택적, 최대 500자)"
+      },
+      "success": {
+        "username": "✓ 사용자 이름 형식이 올바르게 입력되었습니다.",
+        "email": "✓ 이메일 형식이 올바르게 입력되었습니다.",
+        "phone": "✓ 전화번호 형식이 올바르게 입력되었습니다.",
+        "website": "✓ 웹사이트 URL 형식이 올바르게 입력되었습니다.",
+        "age": "✓ 나이가 유효합니다.",
+        "idCard": "✓ 주민등록번호 형식이 올바르게 입력되었습니다.",
+        "address": "✓ 주소가 유효합니다.",
+        "bio": "✓ 소개가 유효합니다."
+      },
+      "submit": "폼 제출",
+      "summaryTitle": "검증 결과 요약",
+      "fieldLabels": {
+        "username": "사용자 이름",
+        "email": "이메일",
+        "phone": "전화번호",
+        "website": "웹사이트",
+        "age": "나이",
+        "idCard": "주민등록번호",
+        "address": "주소",
+        "bio": "개인 소개"
+      },
+      "summaryStatus": {
+        "failed": "❌ 검증 실패",
+        "passed": "✅ 검증 통과",
+        "empty": "⚪ 입력하지 않음"
+      },
+      "infoTitle": "양식 검증 기능 설명",
+      "infoItems": [
+        {
+          "title": "실시간 검증",
+          "description": "입력 시 실시간으로 형식을 확인하고 포커스를 잃으면 검증이 트리거됩니다."
+        },
+        {
+          "title": "다양한 검증 규칙",
+          "description": "필수 항목, 길이, 정규 표현식, 사용자 정의 검증 등 다양한 검증 규칙을 지원합니다."
+        },
+        {
+          "title": "시각적 피드백",
+          "description": "색상, 아이콘, 텍스트를 통해 명확한 검증 상태를 제공합니다."
+        },
+        {
+          "title": "데이터 클리닝",
+          "description": "사용자의 입력 데이터를 자동으로 클리닝하고 표준화합니다."
+        },
+        {
+          "title": "오류 메시지",
+          "description": "유용한 오류 메시지를 제공하여 사용자가 올바르게 입력하도록 안내합니다."
+        },
+        {
+          "title": "장애 접근성 지원",
+          "description": "모든 사용자를 위한 폼을 보장합니다."
+        }
+      ]
+    },
+    "faviconGenerator": {
+      "title": "온라인 Favicon 아이콘 생성기",
+      "description": "이미지를 웹사이트 Favicon 아이콘으로 변환합니다.",
+      "historyTitle": "Favicon 아이콘 생성기",
+      "historyCategory": "이미지 처리",
+      "uploadImageFile": "이미지 파일을 업로드하세요.",
+      "generateFailed": "아이콘 생성에 실패했습니다. 다시 시도해주세요.",
+      "uploadTitle": "이미지 업로드",
+      "uploadAria": "이미지 파일을 업로드하세요.",
+      "dropzoneAria": "이미지를 업로드하려면 클릭하세요. 지원되는 형식은 PNG, JPG, SVG 등이 있습니다",
+      "dropRelease": "마우스를 떼어 이미지를 업로드하세요.",
+      "dropClick": "클릭하거나 드래그하여 이미지를 업로드하세요.",
+      "supportFormats": "PNG 크기 모두 다운로드 (Ctrl+Enter)",
+      "clearImage": "이미지 지우기",
+      "clearImageTitle": "이미지 지우기 (Ctrl+L)",
+      "settingsTitle": "설정",
+      "removeBackground": "배경색 제거",
+      "removeColor": "제거할 색상",
+      "removeColorPicker": "제거할 배경색 선택",
+      "removeColorValue": "제거할 배경색 값",
+      "tolerance": "역치: {{value}}",
+      "toleranceAria": "색상 역치",
+      "toleranceTip": "역치가 클수록 제거되는 색상 범위가 넓어집니다.",
+      "transparentBackground": "투명 배경",
+      "transparentTip": "⚠️ 주의: 원본 이미지 자체에 배경색이 있다면 '배경색 제거'를 체크하세요.",
+      "backgroundColor": "배경색",
+      "backgroundColorPicker": "배경색 선택",
+      "backgroundColorValue": "배경색 값",
+      "selectSize": "크기 선택",
+      "selectedState": "（선택됨）",
+      "sizeAria": "{{size}}x{{size}} 픽셀 크기 {{state}}",
+      "toggleSizeTitle": "{{size}}x{{size}} 크기 전환 (Alt+{{shortcut}})",
+      "previewTitle": "미리보기",
+      "generating": "생성 중...",
+      "downloadSizeAria": "{{size}}x{{size}} 픽셀 아이콘 다운로드",
+      "download": "다운로드",
+      "uploadFirst": "이미지를 먼저 업로드해주세요",
+      "downloadTitle": "다운로드",
+      "downloadAllPng": "모든 크기 PNG 다운로드",
+      "downloadAllPngTitle": "다운로드 모든 PNG 크기 (Ctrl+Enter)",
+      "downloadIco": "favicon.ico 다운로드",
+      "downloadIcoTitle": "favicon.ico 다운로드 (Alt+I)",
+      "usageTitle": "사용 방법",
+      "usageItems": [
+        "배경색 제거: 이미지의 단색 배경(예: 회색, 흰색 등)을 제거할 수 있습니다",
+        "오차값: 오차를 조정하면 유사한 색상을 제거할 수 있으며, 점진적 배경에 적합합니다",
+        "16x16: 브라우저 탭 아이콘",
+        "32x32: 작업 표시줄 단축기",
+        "48x48: Windows 웹 사이트 단축기",
+        "생성된 아이콘을 웹사이트 루트 디렉토리에 위치시킵니다"
+      ]
+    }
+  },
+  "components": {
+    "toolHistory": {
+      "usageCount": "Used {{count}} times",
+      "recentUsed": "Last used: {{value}}",
+      "removeFavorite": "수집에서 제거",
+      "addFavorite": "즐겨찾기에 추가",
+      "removeRecord": "레코드 삭제",
+      "emptyHistory": "아직 도구 역사가 없습니다",
+      "confirmClear": "모든 도구 역사가 정말로 삭제됩니까?",
+      "tabs": {
+        "recent": "Recent",
+        "favorites": "Favorites",
+        "mostUsed": "가장 자주 사용하는"
+      },
+      "title": "도구 역사",
+      "clearHistory": "역사를 클리어",
+      "searchPlaceholder": "검색 기록...",
+      "emptyMessages": {
+        "recent": "최근 사용 기록이 없습니다",
+        "favorites": "아직 즐겨찾는 도구가 없습니다",
+        "mostUsed": "No most-used tools yet"
+      }
+    },
+    "exportFormatSelector": {
+      "buttonText": "결과 내보내기",
+      "exporting": "내보내는 중...",
+      "exportFailed": "내보내기 실패했습니다. 다시 시도해주세요."
+    },
+    "ads": {
+      "loading": "광고를 로드 중입니다...",
+      "carouselTitle": "광고 슬라이드 쇼",
+      "checkConsole": "자세한 로그를 확인하려면 브라우저 개발 도구의 콘솔을 확인하세요."
+    },
+    "networkStatus": {
+      "online": "온라인",
+      "offline": "오프라인",
+      "connected": "네트워크 연결됨",
+      "disconnected": "네트워크 연결 해제됨",
+      "connectedDescription": "이제 모든 기능을 사용할 수 있습니다.",
+      "disconnectedDescription": "일부 기능이 사용할 수 없습니다. 네트워크 연결을 확인하세요.",
+      "requestFailed": "요청 실패"
+    },
+    "keyboardShortcutsHelp": {
+      "title": "키보드 단축키",
+      "close": "닫기",
+      "toggleDescription": "단축키 도움말 표시/숨김",
+      "helpTextBefore": "다음 키를 누르세요:",
+      "helpTextMiddle": "또는",
+      "helpTextAfter": "키를 눌러 이 도움말을 표시하거나 숨길 수 있습니다.",
+      "tipTitle": "팁",
+      "tipItems": [
+        "단축키는 운영 체제에 따라 다르게 표시될 수 있습니다.",
+        "일부 단축키가 브라우저 단축키와 충돌할 수 있습니다.",
+        "Tab 키를 사용하여 페이지 요소 사이로 이동할 수 있습니다.",
+        "Enter 키를 누르면 버튼이나 링크를 활성화할 수 있습니다."
+      ],
+      "closeEsc": "닫기 (ESC)"
+    },
+    "performanceDashboard": {
+      "title": "성능 모니터링 대시보드",
+      "startMonitoring": "모니터링 시작",
+      "stopMonitoring": "모니터링 중지",
+      "exportReport": "보고서 내보내기",
+      "notMeasured": "측정되지 않음",
+      "metrics": {
+        "fcp": "최초 컨텐츠 그리기",
+        "lcp": "최대 컨텐츠 그리기",
+        "fid": "최초 입력 지연",
+        "cls": "누적 레이아웃 오프셋",
+        "ttfb": "첫 바이트 시간"
+      },
+      "memoryTitle": "메모리 사용량",
+      "memory": {
+        "used": "사용된 메모리",
+        "total": "전체 메모리",
+        "usageRate": "사용률"
+      },
+      "tipsTitle": "최적화 제안",
+      "tips": [
+        "모니터링 중에는 애플리케이션을 정상적으로 사용하세요. 데이터는 실시간으로 업데이트됩니다.",
+        "FCP < 1.8s، LCP < 2.5s، FID < 100ms، 그리고 CLS < 0.1은 우수한 것으로 간주됩니다",
+        "메모리 사용률이 80%를 초과할 때 코드 최적화를 권장합니다.",
+        "자세한 보고서를 내보내서 깊은 분석을 할 수 있습니다."
+      ],
+      "emptyState": "성능 분석을 시작하려면 \"시작 모니터링\" 버튼을 클릭하세요."
+    }
+  }
+}

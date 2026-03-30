@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  webtools:
+    build: .
+    container_name: kunqiong-webtools
+    restart: always
+    ports:
+      - "7564:7564"
+    environment:
+      - NODE_ENV=production
+      - PORT=7564
